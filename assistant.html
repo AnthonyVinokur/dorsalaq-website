@@ -1,0 +1,97 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A1F3C">
+  <title>Dorsal AQ | AI Technology Assistant</title>
+  <link rel="stylesheet"
+        href="/assets/dorsalaq-assistant.css">
+  <script type="module"
+          src="/assets/dorsalaq-assistant.mjs"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="Primary">
+      <a class="brand" href="/">DORSAL <span>AQ</span></a>
+      <a href="/">Back to website</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="assistant">
+      <p class="eyebrow">Technology and licensing</p>
+      <h1>Ask Dorsal AQ</h1>
+
+      <p class="intro">
+        Explore our valve-free snorkel technology,
+        patent information and licensing opportunities.
+      </p>
+
+      <div class="suggestions">
+        <button type="button" data-question="How does Dorsal AQ work?">
+          How does Dorsal AQ work?
+        </button>
+        <button type="button" data-question="What is the patent number?">
+          What is the patent number?
+        </button>
+        <button type="button" data-question="Is licensing available?">
+          Is licensing available?
+        </button>
+      </div>
+
+      <form id="assistant-form">
+        <label for="question">Your question</label>
+
+        <textarea id="question"
+                  name="question"
+                  minlength="3"
+                  maxlength="400"
+                  rows="4"
+                  required
+                  placeholder="Ask about Dorsal AQ..."></textarea>
+
+        <p id="character-count" class="muted">
+          0 / 400 characters
+        </p>
+
+        <button id="submit-question" type="submit">
+          Ask Dorsal AQ
+        </button>
+      </form>
+
+      <p id="request-status"
+         role="status"
+         aria-live="polite"></p>
+
+      <section id="answer-panel"
+               aria-labelledby="answer-heading"
+               hidden>
+        <h2 id="answer-heading">Answer</h2>
+        <p id="answer-text"></p>
+        <h3 id="sources-heading">Retrieved references</h3>
+        <ul id="answer-sources"></ul>
+      </section>
+
+      <aside class="notice">
+        <strong>Important information</strong>
+        <p>
+          AI-generated information may be inaccurate.
+          Do not use it for diving safety decisions.
+          Do not submit personal or confidential information.
+          Questions may be processed by an external AI provider.
+        </p>
+      </aside>
+
+      <noscript>
+        JavaScript is required to use the assistant.
+      </noscript>
+    </section>
+  </main>
+
+  <footer>
+    Dorsal AQ &middot; U.S. Patent 10,549,829
+  </footer>
+</body>
+</html>

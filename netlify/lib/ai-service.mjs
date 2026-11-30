@@ -1,4 +1,5 @@
-﻿import { retrieveDocuments } from "./retrieval.mjs";
+import { validateQuestion } from "../../assets/question-contract.mjs";
+import { retrieveDocuments } from "./retrieval.mjs";
 
 export const ABSTENTION =
   "I cannot verify that from the approved Dorsal AQ information.";
@@ -21,11 +22,7 @@ export async function answerQuestion(
     retrieve = retrieveDocuments
   } = {}
 ) {
-  if (
-    typeof question !== "string" ||
-    question.trim().length < 3 ||
-    question.length > 400
-  ) {
+  if (!validateQuestion(question)) {
     throw new AIServiceError("invalid_question", 400);
   }
 

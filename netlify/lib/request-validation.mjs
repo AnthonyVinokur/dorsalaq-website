@@ -1,4 +1,12 @@
-﻿export const MAX_REQUEST_BYTES = 2048;
+import {
+  validateQuestion,
+  MAX_REQUEST_BYTES
+} from "../../assets/question-contract.mjs";
+
+export {
+  validateQuestion,
+  MAX_REQUEST_BYTES
+};
 
 export class RequestValidationError extends Error {
   constructor(code, status = 400) {
@@ -9,14 +17,7 @@ export class RequestValidationError extends Error {
   }
 }
 
-export function validateQuestion(value) {
-  return (
-    typeof value === "string" &&
-    value.trim().length >= 3 &&
-    value.length <= 400 &&
-    !/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/.test(value)
-  );
-}
+
 
 export async function readQuestion(request) {
   const declaredSize = Number(
