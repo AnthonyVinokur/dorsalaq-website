@@ -1,5 +1,6 @@
-﻿import { readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { safeSourceUrl } from "../../assets/source-contract.mjs";
 
 export function loadKnowledge() {
   const raw = readFileSync(
@@ -30,8 +31,7 @@ export function loadKnowledge() {
       !doc.title.trim() ||
       typeof doc.content !== "string" ||
       !doc.content.trim() ||
-      typeof doc.source !== "string" ||
-      new URL(doc.source).origin !== "https://dorsalaq.dev" ||
+      !safeSourceUrl(doc.source) ||
       !Array.isArray(doc.keywords) ||
       doc.keywords.length === 0 ||
       !doc.keywords.every(

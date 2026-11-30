@@ -7,6 +7,8 @@ export const PUBLIC_LIMITS = Object.freeze({
   globalPerDay: 100
 });
 
+export const PRODUCTION_NAMESPACE = "public-v1";
+
 export class PublicAccessError extends Error {
   constructor(code, status = 503) {
     super(code);
@@ -105,7 +107,8 @@ export function isPublicEnabled(value) {
 
 export function buildQuotaCommand(
   clientId,
-  now = Date.now()
+  now = Date.now(),
+  namespace = PRODUCTION_NAMESPACE
 ) {
   if (
     typeof clientId !== "string" ||
@@ -122,7 +125,17 @@ export function buildQuotaCommand(
   const day = Math.floor(now / 86400000);
 
   // Shared Redis hash tag keeps the keys in one slot.
-  const prefix = "dorsalaq:{public-v1}";
+  if (
+    namespace !== PRODUCTION_NAMESPACE &&
+    (
+      typeof namespace !== "string" ||
+      !/^integration-[a-f0-9]{32}$/.test(namespace)
+    )
+  ) {
+    throw new PublicAccessError("invalid_quota_input");
+  }
+
+  const prefix = `dorsalaq:{${namespace}}`;
 
   const keys = [
     `${prefix}:minute:${minute}:${clientId}`,
@@ -153,7 +166,8 @@ export async function reservePublicQuota(
     redisUrl,
     redisToken,
     fetchImpl = globalThis.fetch,
-    now = Date.now()
+    now = Date.now(),
+    namespace = PRODUCTION_NAMESPACE
   } = {}
 ) {
   let url;
@@ -181,7 +195,7 @@ export async function reservePublicQuota(
     );
   }
 
-  const command = buildQuotaCommand(clientId, now);
+  const command = buildQuotaCommand(clientId, now, namespace);
 
   let data;
 

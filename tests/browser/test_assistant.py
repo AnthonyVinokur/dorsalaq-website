@@ -365,3 +365,66 @@ def test_duplicate_submission_is_blocked_while_busy(assistant_page):
     expect(page.locator("#question")).to_be_enabled()
 
     assert len(requests) == 1
+
+
+def test_blob_source_is_not_rendered(assistant_page):
+    page = assistant_page
+
+    mock_answer(
+        page,
+        retrieved_sources=[
+            {
+                "title": "Unsafe blob source",
+                "url": "blob:https://dorsalaq.dev/example",
+            }
+        ],
+    )
+
+    submit_question(page)
+
+    expect(page.locator("#answer-panel")).to_be_visible()
+    expect(page.locator("#answer-sources")).to_be_hidden()
+    expect(page.locator("#answer-sources a")).to_have_count(0)
+
+
+def test_mixed_sources_render_only_approved_links(assistant_page):
+    page = assistant_page
+
+    mock_answer(
+        page,
+        retrieved_sources=[
+            {
+                "title": "Approved patent source",
+                "url": "https://dorsalaq.dev/#patent",
+            },
+            {
+                "title": "Unsafe blob source",
+                "url": "blob:https://dorsalaq.dev/example",
+            },
+            {
+                "title": "Unsafe credential source",
+                "url": "https://user:password@dorsalaq.dev/",
+            },
+            {
+                "title": "Unsafe external source",
+                "url": "https://example.com/",
+            },
+        ],
+    )
+
+    submit_question(page)
+
+    expect(page.locator("#answer-panel")).to_be_visible()
+    expect(page.locator("#answer-sources a")).to_have_count(1)
+
+    approved = page.get_by_role(
+        "link",
+        name="Approved patent source",
+    )
+
+    expect(approved).to_be_visible()
+
+    expect(approved).to_have_attribute(
+        "href",
+        "https://dorsalaq.dev/#patent",
+    )

@@ -1,4 +1,9 @@
+[build]
+  command = "node scripts/build-public.mjs"
+  publish = "dist"
+
 [functions]
+  directory = "netlify/functions"
   included_files = ["knowledge/approved-facts.json"]
 
 [[headers]]

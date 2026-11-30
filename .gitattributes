@@ -1,0 +1,2 @@
+# Preserve reproducible knowledge artifact bytes.
+knowledge/approved-facts.json text eol=lf

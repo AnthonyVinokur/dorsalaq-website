@@ -12,3 +12,6 @@ Thumbs.db
 .pytest_cache/
 test-results/
 playwright-report/
+
+# Generated public deployment
+/dist/

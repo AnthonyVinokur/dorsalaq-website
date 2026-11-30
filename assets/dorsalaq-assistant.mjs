@@ -21,23 +21,8 @@ export function getErrorMessage(status, error) {
   return "The assistant is temporarily unavailable. Please try again later.";
 }
 
-export function safeSourceUrl(value) {
-  try {
-    const url = new URL(value);
-
-    if (
-      url.origin !== "https://dorsalaq.dev" ||
-      url.username ||
-      url.password
-    ) {
-      return null;
-    }
-
-    return url.href;
-  } catch {
-    return null;
-  }
-}
+import { safeSourceUrl } from "./source-contract.mjs";
+export { safeSourceUrl };
 
 export async function submitQuestion(
   question,
