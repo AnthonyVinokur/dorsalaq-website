@@ -215,12 +215,31 @@ export async function reservePublicQuota(
     );
 
     if (!response.ok) {
+      console.error(JSON.stringify({
+        event: "redis_quota_http_error",
+        http_status: response.status
+      }));
+
       throw new Error("Redis HTTP error");
     }
 
     data = await response.json();
 
-  } catch {
+  } catch (error) {
+    console.error(JSON.stringify({
+      event: "redis_quota_request_failed",
+      failure_type:
+        error?.name === "TimeoutError"
+          ? "timeout"
+          : error?.name === "AbortError"
+            ? "aborted"
+            : error?.name === "SyntaxError"
+              ? "invalid_json"
+              : error?.name === "TypeError"
+                ? "transport_or_type_error"
+                : "request_failed"
+    }));
+
     throw new PublicAccessError(
       "quota_service_unavailable"
     );
