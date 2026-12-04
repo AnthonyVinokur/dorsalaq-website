@@ -230,8 +230,15 @@ def test_nav_009_header_geometry(homepage, width):
 ])
 def test_nav_010_geometry_detects_faults(homepage, css, expected):
     assert not header_errors(homepage)
+    # Disable animation before mutation so geometry is sampled at the
+    # injected position rather than during the CSS transform transition.
+    homepage.add_style_tag(content=".site-header * { transition: none !important; }")
+    homepage.evaluate("document.querySelector('.ai-nav-cta').getBoundingClientRect()")
     homepage.add_style_tag(content=css)
-    assert any(expected in error for error in header_errors(homepage))
+    errors = header_errors(homepage)
+    assert any(expected in error for error in errors), (
+        f"Expected {expected!r}; observed {errors!r}; injected CSS: {css}"
+    )
 
 
 def test_nav_011_short_mobile_menu(homepage, site_url):
