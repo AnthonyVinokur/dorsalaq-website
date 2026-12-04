@@ -147,19 +147,30 @@
     }
     .nav-toggle svg { width: 24px; height: 24px; }
 
+    .site-header .logo { flex: none; white-space: nowrap; }
+    .site-header .logo svg { flex: none; }
+    .nav-toggle { flex: none; }
+    .nav-links a, .nav-cta { white-space: nowrap; }
     @media (max-width: 1200px) {
       .nav-toggle { display: inline-flex; }
       .nav-menu {
         position: absolute; left: 0; right: 0; top: var(--nav-h);
         background: var(--navy-900); border-bottom: 1px solid rgba(255,255,255,.1);
         padding: 1rem 1.25rem 1.5rem; display: none;
+        max-height: calc(100dvh - var(--nav-h) - 1px); overflow-y: auto;
       }
       .nav-menu.is-open { display: block; }
       .nav-links { flex-direction: column; align-items: stretch; }
       .nav-links a { padding: .9rem 1rem; font-size: 1.125rem; }
       .nav-cta { margin: .75rem 0 0; width: 100%; }
     }
-    @media (min-width: 1201px) { .nav-menu { display: flex; align-items: center; } }
+    @media (min-width: 1201px) {
+      .site-header .nav { width: min(100% - 2rem, 1440px); gap: .75rem; }
+      .nav-menu { display: flex; align-items: center; gap: .5rem; flex-wrap: nowrap; }
+      .nav-links { flex: none; flex-wrap: nowrap; }
+      .nav-links a { font-size: .9375rem; padding: .6rem .45rem; }
+      .nav-cta { flex: none; margin-left: 0; font-size: .9375rem; padding: .65rem .9rem; }
+    }
 
     /* =====================================================================
        6. SECTION 2: HERO
