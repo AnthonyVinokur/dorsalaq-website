@@ -163,3 +163,87 @@ def test_nav_008_keyboard_navigation(homepage, site_url):
     expect(homepage).to_have_url(
         site_url + "/assistant.html"
     )
+
+
+# Check actual geometry, not only document scroll width.
+def header_errors(page):
+    return page.evaluate("""() => {
+        const nav = document.querySelector('.site-header .nav');
+        const bounds = nav.getBoundingClientRect();
+        const desktop = matchMedia('(min-width: 1201px)').matches;
+        const selector = desktop
+            ? '.site-header .logo, .nav-menu a'
+            : '.site-header .logo, .nav-toggle';
+        const elements = [...document.querySelectorAll(selector)];
+        const errors = [];
+        const rects = elements.map(el => {
+            const r = el.getBoundingClientRect();
+            const name = el.textContent.trim();
+            if (!r.width || !r.height || r.left < bounds.left - 1 ||
+                r.right > bounds.right + 1 || r.top < bounds.top - 1 ||
+                r.bottom > bounds.bottom + 1)
+                errors.push('outside header: ' + name);
+            if (el.scrollHeight > el.clientHeight + 1 ||
+                el.scrollWidth > el.clientWidth + 1)
+                errors.push('internal overflow: ' + name);
+            const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+            const lines = [];
+            while (walker.nextNode()) {
+                if (!walker.currentNode.textContent.trim() ||
+                    walker.currentNode.parentElement.closest('.sr-only')) continue;
+                const range = document.createRange();
+                range.selectNodeContents(walker.currentNode);
+                for (const box of range.getClientRects()) {
+                    if (box.width && !lines.some(y => Math.abs(y - box.top) < 2))
+                        lines.push(box.top);
+                }
+            }
+            if (lines.length > 1) errors.push('wrapped text: ' + name);
+            return r;
+        });
+        for (let i = 0; i < rects.length; i++) {
+            for (let j = i + 1; j < rects.length; j++) {
+                const a = rects[i], b = rects[j];
+                if (Math.min(a.right,b.right)-Math.max(a.left,b.left)>1 &&
+                    Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>1)
+                    errors.push('overlap: ' + i + '/' + j);
+            }
+        }
+        if (desktop && rects.some(r =>
+            Math.abs((r.top+r.bottom)/2 - (bounds.top+bounds.bottom)/2)>2))
+            errors.push('desktop row misalignment');
+        return errors;
+    }""")
+
+
+@pytest.mark.parametrize("width", [320, 390, 768, 1024, 1200, 1201, 1280, 1440, 1920])
+def test_nav_009_header_geometry(homepage, width):
+    homepage.set_viewport_size({"width": width, "height": 900})
+    homepage.evaluate("document.fonts.ready")
+    assert not (errors := header_errors(homepage)), errors
+
+
+@pytest.mark.parametrize("css, expected", [
+    (".ai-nav-cta { transform: translateY(80px) !important; }", "outside header"),
+    (".nav-links a { width: 55px; white-space: normal !important; }", "wrapped text"),
+    (".ai-nav-cta { transform: translateX(-80px) !important; }", "overlap"),
+])
+def test_nav_010_geometry_detects_faults(homepage, css, expected):
+    assert not header_errors(homepage)
+    homepage.add_style_tag(content=css)
+    assert any(expected in error for error in header_errors(homepage))
+
+
+def test_nav_011_short_mobile_menu(homepage, site_url):
+    homepage.set_viewport_size({"width": 390, "height": 320})
+    toggle = homepage.locator(".nav-toggle")
+    toggle.click()
+    menu = homepage.locator(".nav-menu")
+    assert menu.evaluate("(el) => el.getBoundingClientRect().bottom <= innerHeight + 1")
+    assert menu.evaluate("(el) => el.scrollHeight > el.clientHeight")
+    homepage.keyboard.press("Escape")
+    expect(toggle).to_be_focused()
+    expect(toggle).to_have_attribute("aria-expanded", "false")
+    toggle.click()
+    menu.get_by_role("link", name="Ask Dorsal AQ").click()
+    expect(homepage).to_have_url(site_url + "/assistant.html")
