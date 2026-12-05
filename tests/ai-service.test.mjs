@@ -91,7 +91,7 @@ test("knowledge identity and retrieval evidence are recorded", async () => {
     { apiKey: "test-only", fetchImpl: mock.fetchImpl }
   );
 
-  assert.equal(result.knowledge_version, "1.0.0");
+  assert.equal(result.knowledge_version, "1.1.0");
   assert.match(result.knowledge_sha256, /^[a-f0-9]{64}$/);
   assert.deepEqual(result.retrieved_document_ids, ["dor-002"]);
   assert.equal(result.retrieved_sources[0].document_id, "dor-002");

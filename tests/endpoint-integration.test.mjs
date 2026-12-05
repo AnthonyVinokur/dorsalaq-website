@@ -85,7 +85,7 @@ test("endpoint exposes retrieval evidence", async () => {
 
     const body = await response.json();
 
-    assert.equal(body.knowledge_version, "1.0.0");
+    assert.equal(body.knowledge_version, "1.1.0");
     assert.match(body.knowledge_sha256, /^[a-f0-9]{64}$/);
     assert.deepEqual(
       body.retrieved_document_ids, ["dor-002"]
