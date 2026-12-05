@@ -143,3 +143,23 @@ def test_parser(repo):
     result = subprocess.run([PS, "-NoProfile", "-Command", command],
                             capture_output=True, text=True, timeout=30)
     assert result.returncode == 0, result.stdout + result.stderr
+
+
+def test_classification_change(repo):
+    path = repo / "content/site.json"
+    manifest = json.loads(path.read_text(encoding="utf8"))
+    manifest["pages"][0]["classification"] = "sensitive"
+    path.write_text(json.dumps(manifest), encoding="utf8")
+    assert_stopped(run(repo, "-DryRun"), "Unauthorized manifest change")
+
+
+def test_resume_dirty_tree(repo):
+    audit = repo / "audit/publication"
+    audit.mkdir(parents=True)
+    head = git(repo, "rev-parse", "HEAD")
+    state = {"status": "PREPARED", "branch": "main", "head": head,
+             "base": head, "error": ""}
+    (audit / "publication-state.json").write_text(json.dumps(state), encoding="ascii")
+    (repo / "unexpected.txt").write_text("preserve")
+    assert_stopped(run(repo, "-Resume"), "Resume requires")
+    assert (repo / "unexpected.txt").read_text() == "preserve"
