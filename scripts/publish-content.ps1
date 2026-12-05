@@ -1,5 +1,6 @@
+#requires -Version 5.1
 [CmdletBinding()]
-param([string]$Message,[switch]$DryRun,[switch]$ValidateOnly,[switch]$Resume,[int]$TimeoutSeconds=900)
+param([string]$Id,[string]$Text,[string]$Message,[switch]$DryRun,[switch]$ValidateOnly,[switch]$Resume,[ValidateRange(60,3600)][int]$TimeoutSeconds=900)
 $ErrorActionPreference='Stop'
 $repo='AnthonyVinokur/dorsalaq-website'
 Push-Location (Split-Path $PSScriptRoot -Parent)
@@ -11,9 +12,14 @@ function Save-State {
     $state | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 $statePath
 }
 $state=$null
+$lock=$null
 try {
     $audit='audit/publication'
     $statePath=Join-Path $audit 'publication-state.json'
+    $gitDir=Run git @('rev-parse','--git-common-dir')
+    $lock=[System.IO.File]::Open((Join-Path $gitDir 'dor-publication.lock'), 'OpenOrCreate','ReadWrite','None')
+    if ($Resume -and ($Id -or $PSBoundParameters.ContainsKey('Text'))) { throw 'Resume cannot edit content' }
+    if ($DryRun -and $ValidateOnly) { throw 'Choose one validation mode' }
     $origin=Run git @('remote','get-url','origin')
     if ($origin -notmatch '^(https://github\.com/|git@github\.com:)AnthonyVinokur/dorsalaq-website(\.git)?$') { throw 'Unexpected origin' }
     if ($Resume) {
@@ -25,6 +31,26 @@ try {
     } else {
         if ((Run git @('branch','--show-current')) -ne 'main') { throw 'Start on main' }
         $base=Run git @('rev-parse','HEAD')
+        if ($Id -or $PSBoundParameters.ContainsKey('Text')) {
+            if (!$Id -or !$PSBoundParameters.ContainsKey('Text') -or [string]::IsNullOrWhiteSpace($Text)) { throw 'Provide both Id and Text' }
+            if (@(Run git @('status','--porcelain')).Count) { throw 'Direct edit requires clean tree' }
+            $manifest=Get-Content content/site.json -Raw -Encoding UTF8 | ConvertFrom-Json
+            $entry=@($manifest.pages | Where-Object { $_.id -ceq $Id -and $_.classification -ceq 'ordinary' })
+            if ($entry.Count -ne 1) { throw 'Unknown or non-ordinary content ID' }
+            if ($entry[0].text -ceq $Text) { Write-Host 'NO_CHANGES'; return }
+            if ($Text -match '["\r\n\x00-\x1f]' -or $Text.EndsWith('\')) { throw 'Unsupported native argument text' }
+            if ($DryRun) { Write-Host "DRY_RUN: $Id => $Text"; return }
+            if (!$ValidateOnly) {
+                if (Test-Path $statePath) { if ((Get-Content $statePath -Raw | ConvertFrom-Json).status -ne 'PUBLISHED') { throw 'Unfinished publication' } }
+                Run git @('fetch','origin','main') | Out-Host
+                if ((Run git @('rev-parse','origin/main')) -ne $base) { throw 'Main is stale' }
+            }
+            Run node @('scripts/content-edit.mjs',$Id,$Text) | Out-Host
+            $updated=Get-Content content/site.json -Raw -Encoding UTF8 | ConvertFrom-Json
+            $actual=@($updated.pages | Where-Object { $_.id -ceq $Id })
+            if ($actual.Count -ne 1 -or $actual[0].text -cne $Text) { throw 'Edited text differs from request' }
+            if (!$Message) { $Message="content: update $Id" }
+        }
     }
     $paths=@(Run git @('diff','--name-only',$base,'--')) + @(Run git @('ls-files','--others','--exclude-standard'))
     if (!$paths.Count) { Write-Host 'NO_CHANGES'; return }
@@ -72,6 +98,13 @@ try {
         } while ($true)
         Run git @('fetch','origin','main') | Out-Host
         if ((Run git @('rev-parse','origin/main')) -ne $state.base) { throw 'Main advanced; review required' }
+        Run gh @('pr','diff',"$($pr.number)",'--repo',$repo) | Out-Host
+        if ((Read-Host 'Review changes. Type MERGE to publish') -cne 'MERGE') { $state.status='AWAITING_APPROVAL'; Save-State; Write-Host 'STOPPED: PR remains open'; return }
+        $pr=Read-Pr
+        if ($pr.state -ne 'OPEN' -or $pr.headRefOid -ne $state.head) { throw 'PR changed during approval' }
+        Run gh @('pr','checks',"$($pr.number)",'--repo',$repo) | Out-Host
+        Run git @('fetch','origin','main') | Out-Host
+        if ((Run git @('rev-parse','origin/main')) -ne $state.base) { throw 'Main advanced during approval' }
         Run gh @('pr','merge',"$($pr.number)",'--repo',$repo,'--merge','--match-head-commit',$state.head) | Out-Host
         $pr=Read-Pr
     }
@@ -103,4 +136,4 @@ try {
     if ($state) { $state.error=$_.Exception.Message; Save-State }
     Write-Error "STOPPED: $($_.Exception.Message)"
     exit 1
-} finally { Pop-Location }
+} finally { if ($lock) { $lock.Dispose() }; Pop-Location }
