@@ -9,7 +9,9 @@ function Run([string]$Program,[string[]]$Arguments) {
     if ($LASTEXITCODE -ne 0) { throw "Failed: $Program $($Arguments -join ' ')" }
 }
 function Save-State {
-    $state | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 $statePath
+    $temp = "$statePath.tmp"
+    $state | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 $temp
+    if (Test-Path $statePath) { [IO.File]::Replace($temp,$statePath,$null) } else { [IO.File]::Move($temp,$statePath) }
 }
 $state=$null
 $lock=$null
@@ -80,22 +82,23 @@ try {
         $state=[pscustomobject]@{branch=$branch;base=$base;head=(Run git @('rev-parse','HEAD'));message=$Message;status='PREPARED';merge='';error=''}
         Save-State
     }
-    Run git @('push','-u','origin',$state.branch) | Out-Host
     $prs=(Run gh @('pr','list','--repo',$repo,'--head',$state.branch,'--state','all','--json','number') | Out-String | ConvertFrom-Json)
-    if (!$prs) { Run gh @('pr','create','--repo',$repo,'--base','main','--head',$state.branch,'--title',$state.message,'--body','Managed content publication') | Out-Host }
+    if (!$prs) { Run git @('push','-u','origin',$state.branch) | Out-Host; Run gh @('pr','create','--repo',$repo,'--base','main','--head',$state.branch,'--title',$state.message,'--body','Managed content publication') | Out-Host }
     function Read-Pr { Run gh @('pr','view',$state.branch,'--repo',$repo,'--json','number,state,headRefOid,baseRefName,mergeCommit') | Out-String | ConvertFrom-Json }
     $pr=Read-Pr
     if ($pr.headRefOid -ne $state.head -or $pr.baseRefName -ne 'main') { throw 'PR identity mismatch' }
     if ($pr.state -eq 'OPEN') {
         $state.status='WAITING_CI'; Save-State
+        foreach ($workflow in @('dor-content-quality.yml','dor-publication-regression.yml')) {
         $deadline=[DateTime]::UtcNow.AddSeconds($TimeoutSeconds)
         do {
-            $runs=Run gh @('api',"repos/$repo/actions/workflows/dor-content-quality.yml/runs?head_sha=$($state.head)&event=pull_request") | Out-String | ConvertFrom-Json
+            $runs=Run gh @('api',"repos/$repo/actions/workflows/$workflow/runs?head_sha=$($state.head)&event=pull_request") | Out-String | ConvertFrom-Json
             $run=$runs.workflow_runs | Where-Object {$_.head_sha -eq $state.head -and $_.head_branch -eq $state.branch} | Sort-Object id -Descending | Select-Object -First 1
             if ($run -and $run.status -eq 'completed') { if ($run.conclusion -ne 'success') { throw 'CI failed' }; break }
             if ([DateTime]::UtcNow -ge $deadline) { throw 'CI timeout' }
             Start-Sleep -Seconds 10
         } while ($true)
+        }
         Run git @('fetch','origin','main') | Out-Host
         if ((Run git @('rev-parse','origin/main')) -ne $state.base) { throw 'Main advanced; review required' }
         Run gh @('pr','diff',"$($pr.number)",'--repo',$repo) | Out-Host
@@ -133,7 +136,7 @@ try {
     Copy-Item $statePath (Join-Path $audit 'publication-report.json') -Force
     Write-Host 'PUBLISHED' -ForegroundColor Green
 } catch {
-    if ($state) { $state.error=$_.Exception.Message; Save-State }
+    if ($state -and $state.status -ne 'PUBLISHED') { $state.error=$_.Exception.Message; Save-State }
     Write-Error "STOPPED: $($_.Exception.Message)"
     exit 1
 } finally { if ($lock) { $lock.Dispose() }; Pop-Location }
