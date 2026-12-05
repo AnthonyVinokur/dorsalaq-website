@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {validate,render} from './content-gate.mjs';
+const entry={id:'intro',text:'A & B',classification:'ordinary'};
+const data={version:1,pages:[entry]};
+test('valid contract',()=>assert.deepEqual(validate(data),[entry]));
+test('duplicate rejected',()=>assert.throws(()=>validate({...data,pages:[entry,entry]})));
+test('markup rejected',()=>assert.throws(()=>validate({...data,pages:[{...entry,text:'<script>'}]})));
+test('unknown classification rejected',()=>assert.throws(()=>validate({...data,pages:[{...entry,classification:'other'}]})));
+test('escaped rendering and idempotence',()=>{const out=render('<!-- content:intro -->old<!-- /content:intro -->',[entry]);assert.equal(out,'<!-- content:intro -->A &amp; B<!-- /content:intro -->');assert.equal(render(out,[entry]),out)});
+test('missing marker rejected',()=>assert.throws(()=>render('old',[entry])));

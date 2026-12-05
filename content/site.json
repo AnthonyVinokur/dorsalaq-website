@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "product-video-eyebrow",
+      "text": "Product demonstration",
+      "classification": "ordinary"
+    },
+    {
+      "id": "product-video-title",
+      "text": "Dorsal AQ in the water",
+      "classification": "ordinary"
+    },
+    {
+      "id": "product-video-description",
+      "text": "A short underwater demonstration clip.",
+      "classification": "ordinary"
+    }
+  ]
+}

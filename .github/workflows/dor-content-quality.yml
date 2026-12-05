@@ -1,0 +1,24 @@
+name: DOR content quality
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: if [ -f package-lock.json ]; then npm ci; elif [ -f package.json ]; then npm install --ignore-scripts; fi
+      - run: node scripts/content-gate.mjs --check content/site.json index.html
+      - run: node --test
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: python -m pip install pytest pytest-playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m pytest tests/browser -v
