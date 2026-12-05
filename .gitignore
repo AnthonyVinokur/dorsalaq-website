@@ -7,3 +7,11 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+/audit/
+*.pyc
+.pytest_cache/
+test-results/
+playwright-report/
+
+# Generated public deployment
+/dist/

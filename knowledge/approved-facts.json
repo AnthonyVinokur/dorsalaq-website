@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "knowledge_version": "1.0.0",
+  "application_id": "dorsalaq-website",
+  "source_revision": "215cf22",
+  "documents": [
+    {
+      "id": "dor-001",
+      "title": "Product identity",
+      "content": "Dorsal AQ is a valve-free dry snorkel technology.",
+      "source": "https://dorsalaq.dev/#top",
+      "keywords": ["dorsal", "snorkel", "product", "technology", "valve-free"]
+    },
+    {
+      "id": "dor-002",
+      "title": "United States patent",
+      "content": "The Dorsal AQ website identifies U.S. Patent 10,549,829 B1, issued February 4, 2020.",
+      "source": "https://dorsalaq.dev/#patent",
+      "keywords": ["patent", "patents", "10549829", "10,549,829", "issued", "patented"]
+    },
+    {
+      "id": "dor-003",
+      "title": "Operating principle",
+      "content": "The Dorsal AQ design uses dorsal-fin housing geometry to trap a pocket of air over the intake opening.",
+      "source": "https://dorsalaq.dev/#top",
+      "keywords": ["air", "air-lock", "geometry", "housing", "intake", "principle", "works"]
+    },
+    {
+      "id": "dor-004",
+      "title": "Mechanical design",
+      "content": "The Dorsal AQ design eliminates the mechanical float valve used by conventional dry snorkels.",
+      "source": "https://dorsalaq.dev/#top",
+      "keywords": ["valve", "valves", "float", "mechanical", "moving", "parts"]
+    },
+    {
+      "id": "dor-005",
+      "title": "Commercial scope",
+      "content": "The Dorsal AQ website provides technology and licensing information for potential licensees and manufacturing partners. It is not a retail sales website.",
+      "source": "https://dorsalaq.dev/#contact",
+      "keywords": ["license", "licensing", "manufacturing", "partnership", "retail", "purchase", "buy", "sales"]
+    },
+    {
+      "id": "dor-006",
+      "title": "Development status",
+      "content": "The Dorsal AQ website describes the technology as having a working prototype.",
+      "source": "https://dorsalaq.dev/#top",
+      "keywords": ["prototype", "development", "status"]
+    }
+  ]
+}
