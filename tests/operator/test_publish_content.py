@@ -246,6 +246,7 @@ function Invoke-RestMethod {
 }
 if ($scenario -eq 'merged_recovery') { & git.exe update-ref refs/remotes/origin/main $head }
 & (Join-Path (Get-Location) 'scripts/publish-content.ps1') -Resume
+exit $LASTEXITCODE
 """, encoding="ascii")
     env = os.environ.copy()
     env.update(DOR_TEST_SCENARIO=scenario, DOR_TEST_HEAD=head,
