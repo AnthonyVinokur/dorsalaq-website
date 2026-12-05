@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "knowledge_version": "1.0.0",
+  "knowledge_version": "1.1.0",
   "application_id": "dorsalaq-website",
   "source_revision": "215cf22",
   "documents": [
@@ -45,6 +45,27 @@
       "content": "The Dorsal AQ website describes the technology as having a working prototype.",
       "source": "https://dorsalaq.dev/#top",
       "keywords": ["prototype", "development", "status"]
-    }
+    },
+    {
+     "id": "dor-007",
+     "title": "Inventor identity",
+     "content": "The inventors listed for the Dorsal AQ snorkel system, U.S. Patent 10,549,829 B1, are Anthony Vinokur, Pavel Flider, and Galina Levinson. Anthony Vinokur is a co-inventor and the website's designated contact.",
+     "source": "https://dorsalaq.dev/#patent",
+     "keywords": [
+     "inventor",
+     "inventors",
+      "invented",
+     "invention",
+     "co-inventor",
+     "creator",
+      "created",
+     "vinokur",
+     "flider",
+     "levinson",
+     "who developed",
+     "who designed"
   ]
 }
+
+    ]
+  }

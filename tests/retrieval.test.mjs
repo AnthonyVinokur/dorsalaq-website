@@ -93,6 +93,21 @@ test("substring does not create false keyword match", () => {
 test("retrieval includes knowledge identity", () => {
   const result = retrieveDocuments("patent");
 
-  assert.equal(result.knowledge_version, "1.0.0");
+  assert.equal(result.knowledge_version, "1.1.0");
   assert.match(result.knowledge_sha256, /^[a-f0-9]{64}$/);
+});
+
+test("inventor question retrieves inventor document", () => {
+  const result = retrieveDocuments(
+    "Who invented Dorsal AQ?"
+  );
+
+  assert.equal(
+    result.status,
+    "CONTEXT_RETRIEVED"
+  );
+
+  assert.ok(
+    result.retrieved_document_ids.includes("dor-007")
+  );
 });
