@@ -9,9 +9,11 @@ function Run([string]$Program,[string[]]$Arguments) {
     if ($LASTEXITCODE -ne 0) { throw "Failed: $Program $($Arguments -join ' ')" }
 }
 function Save-State {
-    $temp = "$statePath.tmp"
+    $destination = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($statePath)
+    $temp = "$destination.tmp"
+    $backup = "$destination.bak"
     $state | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 $temp
-    if (Test-Path $statePath) { [IO.File]::Replace($temp,$statePath,$null) } else { [IO.File]::Move($temp,$statePath) }
+    if (Test-Path -LiteralPath $destination) { [IO.File]::Replace($temp,$destination,$backup) } else { [IO.File]::Move($temp,$destination) }
 }
 $state=$null
 $lock=$null
@@ -136,7 +138,11 @@ try {
     Copy-Item $statePath (Join-Path $audit 'publication-report.json') -Force
     Write-Host 'PUBLISHED' -ForegroundColor Green
 } catch {
-    if ($state -and $state.status -ne 'PUBLISHED') { $state.error=$_.Exception.Message; Save-State }
-    Write-Error "STOPPED: $($_.Exception.Message)"
+    $originalError=$_.Exception.Message
+    if ($state -and $state.status -ne 'PUBLISHED') {
+        try { $state.error=$originalError; Save-State }
+        catch { Write-Warning "Recovery state write failed: $($_.Exception.Message)" }
+    }
+    Write-Error "STOPPED: $originalError" -ErrorAction Continue
     exit 1
 } finally { if ($lock) { $lock.Dispose() }; Pop-Location }
