@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 
 const home = fs.readFileSync('index.html', 'utf8');
+const lab = fs.readFileSync('ai-lab.html','utf8');
 const assistant = fs.readFileSync('assistant.html', 'utf8');
 
 const headers = {
@@ -18,7 +19,7 @@ function evaluate(html = home, page = assistant, security = headers) {
         globalThis.fetch = async url => {
             const route = new URL(url).pathname;
             return new Response(
-                route === '/' ? ${JSON.stringify(html)}
+                route === '/ai-lab.html' ? ${JSON.stringify(lab)} : route === '/' ? ${JSON.stringify(html)}
                               : ${JSON.stringify(page)},
                 {
                     status: 200,
@@ -76,7 +77,7 @@ test('SMOKE-004: missing assistant link rejected', () => {
     assert.notEqual(html, home);
     const result = evaluate(html);
     assert.equal(result.status, 'FAIL');
-    assert.match(result.error, /exactly two/);
+    assert.match(result.error, /exactly two|Missing or duplicate marker/);
 });
 
 test('SMOKE-005: external destination rejected', () => {

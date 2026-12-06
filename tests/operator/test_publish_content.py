@@ -23,7 +23,7 @@ def repo(tmp_path):
     for name in ("scripts", "content"):
         (root / name).mkdir()
     for name in ("scripts/publish-content.ps1", "scripts/content-edit.mjs",
-                 "scripts/content-gate.mjs", "content/site.json", "index.html", ".gitignore"):
+                 "scripts/content-gate.mjs", "content/site.json", "index.html", "assistant.html", "ai-lab.html", ".gitignore"):
         shutil.copyfile(ROOT / name, root / name)
     # The acceptance gate is deliberately simulated, never a live browser run.
     (root / "scripts/content-acceptance.ps1").write_text(
