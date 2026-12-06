@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {validate,render} from './content-gate.mjs';
+import {validate,render,forFile} from './content-gate.mjs';
 export const entries=[['product-video-eyebrow','Product demonstration','<p class="eyebrow">'],['product-video-title','Dorsal AQ in the water','<h2 id="product-video-title">'],['product-video-description','A short underwater demonstration clip.','<p class="lead">']];
 export function migrate(html){
  const pages=entries.map(([id,text])=>({id,text,classification:'ordinary'}));
@@ -14,6 +14,6 @@ export function migrate(html){
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const html='index.html', manifest='content/site.json';
- if(fs.existsSync(manifest)) {const original=fs.readFileSync(html,'utf8');if(render(original,validate(JSON.parse(fs.readFileSync(manifest,'utf8'))))!==original)throw Error('Existing manifest drift'); console.log('Already migrated');}
+ if(fs.existsSync(manifest)) {const original=fs.readFileSync(html,'utf8');if(render(original,forFile(validate(JSON.parse(fs.readFileSync(manifest,'utf8'))),html))!==original)throw Error('Existing manifest drift'); console.log('Already migrated');}
  else {const original=fs.readFileSync(html,'utf8');const result=migrate(original);fs.mkdirSync('content',{recursive:true});fs.writeFileSync(manifest,JSON.stringify(result.manifest,null,2)+'\n',{flag:'wx'});try{fs.writeFileSync(html,result.html)}catch(e){fs.unlinkSync(manifest);throw e;}console.log('Migrated three unchanged text nodes');}
 }

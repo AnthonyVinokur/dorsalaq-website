@@ -59,9 +59,9 @@ try {
     $paths=@(Run git @('diff','--name-only',$base,'--')) + @(Run git @('ls-files','--others','--exclude-standard'))
     if (!$paths.Count) { Write-Host 'NO_CHANGES'; return }
     foreach ($path in $paths) {
-        if ($path -cnotin @('content/site.json','index.html')) { throw "Unauthorized change: $path" }
+        if ($path -cnotin @('content/site.json','index.html','assistant.html','ai-lab.html')) { throw "Unauthorized change: $path" }
     }
-    Run node @('--input-type=module','-e',"import fs from 'node:fs'; import {execFileSync} from 'node:child_process'; import {render,validate} from './scripts/content-gate.mjs'; const old=execFileSync('git',['show',process.argv[1]+':index.html'],{encoding:'utf8'}); const before=JSON.parse(execFileSync('git',['show',process.argv[1]+':content/site.json'],{encoding:'utf8'})); const after=JSON.parse(fs.readFileSync('content/site.json','utf8')); const m=validate(after); if(before.pages.length!==m.length || JSON.stringify({...before,pages:[]})!==JSON.stringify({...after,pages:[]}) || before.pages.some((p,i)=>JSON.stringify({...p,text:''})!==JSON.stringify({...m[i],text:''}) || (p.classification!=='ordinary' && p.text!==m[i].text))) throw Error('Unauthorized manifest change'); if(render(old,m).replace(/\r\n/g,'\n')!==fs.readFileSync('index.html','utf8').replace(/\r\n/g,'\n')) throw Error('Unmanaged HTML change');",$base) | Out-Host
+    Run node @('--input-type=module','-e',"import fs from 'node:fs'; import {execFileSync} from 'node:child_process'; import {render,validate,managedFiles,forFile} from './scripts/content-gate.mjs'; const before=JSON.parse(execFileSync('git',['show',process.argv[1]+':content/site.json'],{encoding:'utf8'})); const after=JSON.parse(fs.readFileSync('content/site.json','utf8')); const m=validate(after); if(before.pages.length!==m.length || JSON.stringify({...before,pages:[]})!==JSON.stringify({...after,pages:[]}) || before.pages.some((p,i)=>JSON.stringify({...p,text:''})!==JSON.stringify({...m[i],text:''}) || (p.classification!=='ordinary' && p.text!==m[i].text))) throw Error('Unauthorized manifest change'); for(const f of managedFiles){const old=execFileSync('git',['show',process.argv[1]+':'+f],{encoding:'utf8'}); if(render(old,forFile(m,f)).replace(/\r\n/g,'\n')!==fs.readFileSync(f,'utf8').replace(/\r\n/g,'\n')) throw Error('Unmanaged HTML change');}",$base) | Out-Host
     if ($DryRun) { Write-Host 'DRY_RUN: scope verified'; return }
     Run powershell @('-NoProfile','-File','scripts/content-acceptance.ps1') | Out-Host
     if ($ValidateOnly) { Write-Host 'VALIDATED'; return }
@@ -79,7 +79,7 @@ try {
         New-Item -ItemType Directory -Force $audit | Out-Null
         $branch='content/publish-'+[guid]::NewGuid().ToString('N')
         Run git @('switch','-c',$branch) | Out-Host
-        Run git @('add','--','content/site.json','index.html') | Out-Host
+        Run git @('add','--','content/site.json','index.html','assistant.html','ai-lab.html') | Out-Host
         Run git @('commit','-m',$Message) | Out-Host
         $state=[pscustomobject]@{branch=$branch;base=$base;head=(Run git @('rev-parse','HEAD'));message=$Message;status='PREPARED';merge='';error=''}
         Save-State

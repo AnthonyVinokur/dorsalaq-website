@@ -4,17 +4,3119 @@
     {
       "id": "product-video-eyebrow",
       "text": "Product demonstration",
-      "classification": "ordinary"
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text"
     },
     {
       "id": "product-video-title",
       "text": "Watch Dorsal AQ Live.",
-      "classification": "ordinary"
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text"
     },
     {
       "id": "product-video-description",
       "text": "Watch Dorsal AQ in action underwater.",
-      "classification": "ordinary"
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text"
+    },
+    {
+      "id": "index-skip-to-main-content-2",
+      "text": "Skip to main content",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Skip to main content",
+      "originalText": "Skip to main content"
+    },
+    {
+      "id": "index-dorsal-4",
+      "text": "DORSAL",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "DORSAL",
+      "originalText": "DORSAL"
+    },
+    {
+      "id": "index-aq-5",
+      "text": "AQ",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "AQ",
+      "originalText": "AQ"
+    },
+    {
+      "id": "index-menu-7",
+      "text": "Menu",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Menu",
+      "originalText": "Menu"
+    },
+    {
+      "id": "index-comparison-8",
+      "text": "Comparison",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Comparison",
+      "originalText": "Comparison"
+    },
+    {
+      "id": "index-how-it-works-9",
+      "text": "How It Works",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "How It Works",
+      "originalText": "How It Works"
+    },
+    {
+      "id": "index-patent-10",
+      "text": "Patent",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent",
+      "originalText": "Patent"
+    },
+    {
+      "id": "index-manufacturing-11",
+      "text": "Manufacturing",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Manufacturing",
+      "originalText": "Manufacturing"
+    },
+    {
+      "id": "index-faq-12",
+      "text": "FAQ",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "FAQ",
+      "originalText": "FAQ"
+    },
+    {
+      "id": "index-licensing-inquiries-13",
+      "text": "Licensing Inquiries",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Licensing Inquiries",
+      "originalText": "Licensing Inquiries"
+    },
+    {
+      "id": "index-ask-dorsal-aq-14",
+      "text": "Ask Dorsal AQ",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Ask Dorsal AQ",
+      "originalText": "Ask Dorsal AQ"
+    },
+    {
+      "id": "index-available-for-licensing-u-s-patent-10-549-829-15",
+      "text": "Available for licensing · U.S. Patent 10,549,829",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Available for licensing &middot; U.S. Patent 10,549,829",
+      "originalText": "Available for licensing · U.S. Patent 10,549,829"
+    },
+    {
+      "id": "index-hero-title-16",
+      "text": "The dry snorkel",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The dry snorkel",
+      "originalText": "The dry snorkel"
+    },
+    {
+      "id": "index-without-a-valve-17",
+      "text": "without a valve.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "without a valve.",
+      "originalText": "without a valve."
+    },
+    {
+      "id": "index-conventional-dry-snorkels-rely-on-a-mechanica-18",
+      "text": "Conventional dry snorkels rely on a mechanical float valve to seal the airway upon submersion.\n            The Dorsal AQ eliminates this component entirely. Instead, its patented dorsal-fin housing utilizes a\n            hydrodynamic diving-bell geometry to trap a pocket of air over the intake opening, preventing water ingress\n            without moving parts. This solid-state design removes failure points caused by mechanical wear, seal\n            degradation, or particulate fouling from sand and marine debris.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Conventional dry snorkels rely on a mechanical float valve to seal the airway upon submersion.\n            The Dorsal AQ eliminates this component entirely. Instead, its patented dorsal-fin housing utilizes a\n            hydrodynamic diving-bell geometry to trap a pocket of air over the intake opening, preventing water ingress\n            without moving parts. This solid-state design removes failure points caused by mechanical wear, seal\n            degradation, or particulate fouling from sand and marine debris.",
+      "originalText": "Conventional dry snorkels rely on a mechanical float valve to seal the airway upon submersion.\n            The Dorsal AQ eliminates this component entirely. Instead, its patented dorsal-fin housing utilizes a\n            hydrodynamic diving-bell geometry to trap a pocket of air over the intake opening, preventing water ingress\n            without moving parts. This solid-state design removes failure points caused by mechanical wear, seal\n            degradation, or particulate fouling from sand and marine debris."
+    },
+    {
+      "id": "index-see-how-it-compares-19",
+      "text": "See how it compares",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "See how it compares",
+      "originalText": "See how it compares"
+    },
+    {
+      "id": "index-licensing-inquiries-20",
+      "text": "Licensing inquiries",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Licensing inquiries",
+      "originalText": "Licensing inquiries"
+    },
+    {
+      "id": "index-ask-dorsal-aq-21",
+      "text": "Ask Dorsal AQ",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Ask Dorsal AQ",
+      "originalText": "Ask Dorsal AQ"
+    },
+    {
+      "id": "index-issued-patent-working-prototype-open-to-licen-22",
+      "text": "Issued patent · Working prototype · Open to license or manufacturing partnership",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Issued patent &middot; Working prototype &middot; Open to license or manufacturing partnership",
+      "originalText": "Issued patent · Working prototype · Open to license or manufacturing partnership"
+    },
+    {
+      "id": "index-patented-24",
+      "text": "Patented",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patented",
+      "originalText": "Patented"
+    },
+    {
+      "id": "index-u-s-patent-10-549-829-b1-25",
+      "text": "U.S. Patent 10,549,829 B1",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "U.S. Patent 10,549,829 B1",
+      "originalText": "U.S. Patent 10,549,829 B1"
+    },
+    {
+      "id": "index-issued-u-s-patent-27",
+      "text": "Issued U.S. patent",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Issued U.S. patent",
+      "originalText": "Issued U.S. patent"
+    },
+    {
+      "id": "index-no-10-549-829-b1-feb-4-2020-28",
+      "text": "No. 10,549,829 B1, Feb. 4, 2020",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "No. 10,549,829 B1, Feb. 4, 2020",
+      "originalText": "No. 10,549,829 B1, Feb. 4, 2020"
+    },
+    {
+      "id": "index-status-active-29",
+      "text": "Status: Active",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Status: Active",
+      "originalText": "Status: Active"
+    },
+    {
+      "id": "index-maintenance-fees-current-30",
+      "text": "Maintenance fees current",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Maintenance fees current",
+      "originalText": "Maintenance fees current"
+    },
+    {
+      "id": "index-zero-valves-31",
+      "text": "Zero valves",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Zero valves",
+      "originalText": "Zero valves"
+    },
+    {
+      "id": "index-no-float-seat-hinge-or-spring-at-the-top-32",
+      "text": "No float, seat, hinge or spring at the top",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "No float, seat, hinge or spring at the top",
+      "originalText": "No float, seat, hinge or spring at the top"
+    },
+    {
+      "id": "index-the-market-today-33",
+      "text": "The market today",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The market today",
+      "originalText": "The market today"
+    },
+    {
+      "id": "index-market-title-34",
+      "text": "Every snorkel on the market uses one of three approaches. Dorsal AQ is a fourth.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Every snorkel on the market uses one of three approaches. Dorsal AQ is a fourth.",
+      "originalText": "Every snorkel on the market uses one of three approaches. Dorsal AQ is a fourth."
+    },
+    {
+      "id": "index-existing-snorkels-either-leave-the-tube-open-35",
+      "text": "Existing snorkels either leave the tube open, deflect water with a guard, or seal the tube with a floating valve. Each has a known weakness. Dorsal AQ keeps water out with trapped air and the shape of the housing.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Existing snorkels either leave the tube open, deflect water with a guard, or seal the tube with a floating valve. Each has a known weakness. Dorsal AQ keeps water out with trapped air and the shape of the housing.",
+      "originalText": "Existing snorkels either leave the tube open, deflect water with a guard, or seal the tube with a floating valve. Each has a known weakness. Dorsal AQ keeps water out with trapped air and the shape of the housing."
+    },
+    {
+      "id": "index-type-1-36",
+      "text": "Type 1",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Type 1",
+      "originalText": "Type 1"
+    },
+    {
+      "id": "index-classic-wet-snorkel-37",
+      "text": "Classic (“wet”) snorkel",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Classic (“wet”) snorkel",
+      "originalText": "Classic (“wet”) snorkel"
+    },
+    {
+      "id": "index-an-open-j-shaped-tube-anything-that-reaches-t-38",
+      "text": "An open J-shaped tube. Anything that reaches the top, from splash and wave wash-over to a dive, goes straight down the tube and has to be blown out.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "An open J-shaped tube. Anything that reaches the top, from splash and wave wash-over to a dive, goes straight down the tube and has to be blown out.",
+      "originalText": "An open J-shaped tube. Anything that reaches the top, from splash and wave wash-over to a dive, goes straight down the tube and has to be blown out."
+    },
+    {
+      "id": "index-type-2-39",
+      "text": "Type 2",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Type 2",
+      "originalText": "Type 2"
+    },
+    {
+      "id": "index-semi-dry-snorkel-40",
+      "text": "Semi-dry snorkel",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Semi-dry snorkel",
+      "originalText": "Semi-dry snorkel"
+    },
+    {
+      "id": "index-adds-a-splash-guard-a-deflector-at-the-top-an-41",
+      "text": "Adds a splash guard (a deflector) at the top and usually a purge valve at the bottom. It deflects spray, but water still enters when a wave rolls over the top or the snorkel is submerged.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Adds a splash guard (a deflector) at the top and usually a purge valve at the bottom. It deflects spray, but water still enters when a wave rolls over the top or the snorkel is submerged.",
+      "originalText": "Adds a splash guard (a deflector) at the top and usually a purge valve at the bottom. It deflects spray, but water still enters when a wave rolls over the top or the snorkel is submerged."
+    },
+    {
+      "id": "index-type-3-42",
+      "text": "Type 3",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Type 3",
+      "originalText": "Type 3"
+    },
+    {
+      "id": "index-dry-snorkel-43",
+      "text": "Dry snorkel",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Dry snorkel",
+      "originalText": "Dry snorkel"
+    },
+    {
+      "id": "index-adds-a-buoyant-float-valve-that-should-rise-a-44",
+      "text": "Adds a buoyant float valve that should rise and seal the tube when submerged. The valve is the weak point: sand, salt and wear can make it stick or leak, and the valve adds resistance at the surface.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Adds a buoyant float valve that should rise and seal the tube when submerged. The valve is the weak point: sand, salt and wear can make it stick or leak, and the valve adds resistance at the surface.",
+      "originalText": "Adds a buoyant float valve that should rise and seal the tube when submerged. The valve is the weak point: sand, salt and wear can make it stick or leak, and the valve adds resistance at the surface."
+    },
+    {
+      "id": "index-new-category-45",
+      "text": "New category",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "New category",
+      "originalText": "New category"
+    },
+    {
+      "id": "index-dorsal-aq-air-lock-snorkel-46",
+      "text": "Dorsal AQ: Air-Lock Snorkel",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Dorsal AQ: Air-Lock Snorkel",
+      "originalText": "Dorsal AQ: Air-Lock Snorkel"
+    },
+    {
+      "id": "index-engineered-without-mechanical-valves-the-dors-47",
+      "text": "Engineered without mechanical valves, the Dorsal AQ features a closed, fin-shaped housing that surrounds the top of the breathing tube, with a single air slot positioned at its lowest edge. When submerged, this housing traps a protective pocket of air that prevents water from reaching the tube opening.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Engineered without mechanical valves, the Dorsal AQ features a closed, fin-shaped housing that surrounds the top of the breathing tube, with a single air slot positioned at its lowest edge. When submerged, this housing traps a protective pocket of air that prevents water from reaching the tube opening.",
+      "originalText": "Engineered without mechanical valves, the Dorsal AQ features a closed, fin-shaped housing that surrounds the top of the breathing tube, with a single air slot positioned at its lowest edge. When submerged, this housing traps a protective pocket of air that prevents water from reaching the tube opening."
+    },
+    {
+      "id": "index-on-the-surface-the-enclosed-design-blocks-wav-48",
+      "text": "On the surface, the enclosed design blocks waves, splashes, sea spray and rain of any intensity from entering the airway.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "On the surface, the enclosed design blocks waves, splashes, sea spray and rain of any intensity from entering the airway.",
+      "originalText": "On the surface, the enclosed design blocks waves, splashes, sea spray and rain of any intensity from entering the airway."
+    },
+    {
+      "id": "index-side-by-side-49",
+      "text": "Side-by-side",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Side-by-side",
+      "originalText": "Side-by-side"
+    },
+    {
+      "id": "index-comparison-title-50",
+      "text": "How Dorsal AQ compares with every other snorkel type",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "How Dorsal AQ compares with every other snorkel type",
+      "originalText": "How Dorsal AQ compares with every other snorkel type"
+    },
+    {
+      "id": "index-each-row-is-a-question-a-product-team-will-as-51",
+      "text": "Each row is a question a product team will ask. The Dorsal AQ column is highlighted.",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Each row is a question a product team will ask. The Dorsal AQ column is highlighted.",
+      "originalText": "Each row is a question a product team will ask. The Dorsal AQ column is highlighted."
+    },
+    {
+      "id": "index-comparison-caption-52",
+      "text": "Comparison of snorkel types: classic, semi-dry, dry (float valve) and Dorsal AQ",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Comparison of snorkel types: classic, semi-dry, dry (float valve) and Dorsal AQ",
+      "originalText": "Comparison of snorkel types: classic, semi-dry, dry (float valve) and Dorsal AQ"
+    },
+    {
+      "id": "index-feature-53",
+      "text": "Feature",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Feature",
+      "originalText": "Feature"
+    },
+    {
+      "id": "index-classic-54",
+      "text": "Classic",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Classic",
+      "originalText": "Classic"
+    },
+    {
+      "id": "index-semi-dry-55",
+      "text": "Semi-dry",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Semi-dry",
+      "originalText": "Semi-dry"
+    },
+    {
+      "id": "index-dry-float-valve-56",
+      "text": "Dry (float valve)",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Dry (float valve)",
+      "originalText": "Dry (float valve)"
+    },
+    {
+      "id": "index-dorsal-aq-57",
+      "text": "Dorsal AQ",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Dorsal AQ",
+      "originalText": "Dorsal AQ"
+    },
+    {
+      "id": "index-how-water-is-kept-out-58",
+      "text": "How water is kept out",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "How water is kept out",
+      "originalText": "How water is kept out"
+    },
+    {
+      "id": "index-not-kept-out-open-tube-59",
+      "text": "Not kept out. Open tube",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Not kept out. Open tube",
+      "originalText": "Not kept out. Open tube"
+    },
+    {
+      "id": "index-splash-guard-deflects-spray-60",
+      "text": "Splash guard deflects spray",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Splash guard deflects spray",
+      "originalText": "Splash guard deflects spray"
+    },
+    {
+      "id": "index-float-valve-seals-the-tube-splash-guard-on-to-61",
+      "text": "Float valve seals the tube; splash guard on top",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Float valve seals the tube; splash guard on top",
+      "originalText": "Float valve seals the tube; splash guard on top"
+    },
+    {
+      "id": "index-trapped-air-pocket-62",
+      "text": "Trapped air pocket",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Trapped air pocket",
+      "originalText": "Trapped air pocket"
+    },
+    {
+      "id": "index-in-a-closed-housing-diving-bell-principle-63",
+      "text": "in a closed housing (diving-bell principle)",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "in a closed housing (diving-bell principle)",
+      "originalText": "in a closed housing (diving-bell principle)"
+    },
+    {
+      "id": "index-surface-splash-and-spray-64",
+      "text": "Surface splash and spray",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Surface splash and spray",
+      "originalText": "Surface splash and spray"
+    },
+    {
+      "id": "index-enters-tube-65",
+      "text": "Enters tube",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Enters tube",
+      "originalText": "Enters tube"
+    },
+    {
+      "id": "index-mostly-deflected-66",
+      "text": "Mostly deflected",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Mostly deflected",
+      "originalText": "Mostly deflected"
+    },
+    {
+      "id": "index-mostly-deflected-67",
+      "text": "Mostly deflected",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Mostly deflected",
+      "originalText": "Mostly deflected"
+    },
+    {
+      "id": "index-blocked-68",
+      "text": "Blocked",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Blocked",
+      "originalText": "Blocked"
+    },
+    {
+      "id": "index-opening-sits-high-inside-a-closed-shell-the-o-69",
+      "text": "Opening sits high inside a closed shell; the only inlet faces down",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Opening sits high inside a closed shell; the only inlet faces down",
+      "originalText": "Opening sits high inside a closed shell; the only inlet faces down"
+    },
+    {
+      "id": "index-wave-washing-over-the-top-70",
+      "text": "Wave washing over the top",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Wave washing over the top",
+      "originalText": "Wave washing over the top"
+    },
+    {
+      "id": "index-floods-71",
+      "text": "Floods",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Floods",
+      "originalText": "Floods"
+    },
+    {
+      "id": "index-water-enters-72",
+      "text": "Water enters",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Water enters",
+      "originalText": "Water enters"
+    },
+    {
+      "id": "index-depends-on-valve-response-73",
+      "text": "Depends on valve response",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Depends on valve response",
+      "originalText": "Depends on valve response"
+    },
+    {
+      "id": "index-blocked-74",
+      "text": "Blocked",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Blocked",
+      "originalText": "Blocked"
+    },
+    {
+      "id": "index-air-pocket-forms-the-moment-the-slot-goes-und-75",
+      "text": "Air pocket forms the moment the slot goes under",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Air pocket forms the moment the slot goes under",
+      "originalText": "Air pocket forms the moment the slot goes under"
+    },
+    {
+      "id": "index-full-submersion-surface-dive-76",
+      "text": "Full submersion (surface dive)",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Full submersion (surface dive)",
+      "originalText": "Full submersion (surface dive)"
+    },
+    {
+      "id": "index-floods-77",
+      "text": "Floods",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Floods",
+      "originalText": "Floods"
+    },
+    {
+      "id": "index-floods-78",
+      "text": "Floods",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Floods",
+      "originalText": "Floods"
+    },
+    {
+      "id": "index-sealed-if-the-valve-works-79",
+      "text": "Sealed, if the valve works",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Sealed, if the valve works",
+      "originalText": "Sealed, if the valve works"
+    },
+    {
+      "id": "index-protected-80",
+      "text": "Protected",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Protected",
+      "originalText": "Protected"
+    },
+    {
+      "id": "index-to-a-design-depth-set-by-housing-volume-and-s-81",
+      "text": "to a design depth set by housing volume and slot-to-opening distance",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "to a design depth set by housing volume and slot-to-opening distance",
+      "originalText": "to a design depth set by housing volume and slot-to-opening distance"
+    },
+    {
+      "id": "index-moving-parts-at-the-top-82",
+      "text": "Moving parts at the top",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Moving parts at the top",
+      "originalText": "Moving parts at the top"
+    },
+    {
+      "id": "index-none-83",
+      "text": "None",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "None",
+      "originalText": "None"
+    },
+    {
+      "id": "index-none-or-a-hinged-guard-84",
+      "text": "None, or a hinged guard",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "None, or a hinged guard",
+      "originalText": "None, or a hinged guard"
+    },
+    {
+      "id": "index-float-seat-cage-and-often-a-hinge-85",
+      "text": "Float, seat, cage and often a hinge",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Float, seat, cage and often a hinge",
+      "originalText": "Float, seat, cage and often a hinge"
+    },
+    {
+      "id": "index-none-86",
+      "text": "None",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "None",
+      "originalText": "None"
+    },
+    {
+      "id": "index-typical-failure-mode-87",
+      "text": "Typical failure mode",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Typical failure mode",
+      "originalText": "Typical failure mode"
+    },
+    {
+      "id": "index-flooding-88",
+      "text": "Flooding",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Flooding",
+      "originalText": "Flooding"
+    },
+    {
+      "id": "index-flooding-in-waves-and-dives-guard-can-crack-89",
+      "text": "Flooding in waves and dives; guard can crack",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Flooding in waves and dives; guard can crack",
+      "originalText": "Flooding in waves and dives; guard can crack"
+    },
+    {
+      "id": "index-valve-sticks-clogs-or-wears-then-leaks-withou-90",
+      "text": "Valve sticks, clogs or wears, then leaks without warning",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Valve sticks, clogs or wears, then leaks without warning",
+      "originalText": "Valve sticks, clogs or wears, then leaks without warning"
+    },
+    {
+      "id": "index-no-mechanism-to-fail-91",
+      "text": "No mechanism to fail.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "No mechanism to fail.",
+      "originalText": "No mechanism to fail."
+    },
+    {
+      "id": "index-protection-comes-from-the-shape-itself-92",
+      "text": "Protection comes from the shape itself",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Protection comes from the shape itself",
+      "originalText": "Protection comes from the shape itself"
+    },
+    {
+      "id": "index-airflow-at-the-top-93",
+      "text": "Airflow at the top",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Airflow at the top",
+      "originalText": "Airflow at the top"
+    },
+    {
+      "id": "index-unobstructed-94",
+      "text": "Unobstructed",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Unobstructed",
+      "originalText": "Unobstructed"
+    },
+    {
+      "id": "index-lightly-baffled-95",
+      "text": "Lightly baffled",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Lightly baffled",
+      "originalText": "Lightly baffled"
+    },
+    {
+      "id": "index-air-passes-around-the-valve-adding-resistance-96",
+      "text": "Air passes around the valve, adding resistance",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Air passes around the valve, adding resistance",
+      "originalText": "Air passes around the valve, adding resistance"
+    },
+    {
+      "id": "index-unobstructed-97",
+      "text": "Unobstructed",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Unobstructed",
+      "originalText": "Unobstructed"
+    },
+    {
+      "id": "index-opening-inside-an-open-air-chamber-98",
+      "text": "opening inside an open air chamber",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "opening inside an open air chamber",
+      "originalText": "opening inside an open air chamber"
+    },
+    {
+      "id": "index-exhaled-air-management-99",
+      "text": "Exhaled-air management",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Exhaled-air management",
+      "originalText": "Exhaled-air management"
+    },
+    {
+      "id": "index-not-addressed-100",
+      "text": "Not addressed",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Not addressed",
+      "originalText": "Not addressed"
+    },
+    {
+      "id": "index-not-addressed-101",
+      "text": "Not addressed",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Not addressed",
+      "originalText": "Not addressed"
+    },
+    {
+      "id": "index-not-addressed-102",
+      "text": "Not addressed",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Not addressed",
+      "originalText": "Not addressed"
+    },
+    {
+      "id": "index-slanted-opening-103",
+      "text": "Slanted opening",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Slanted opening",
+      "originalText": "Slanted opening"
+    },
+    {
+      "id": "index-steers-exhaled-air-toward-the-slot-to-reduce-104",
+      "text": "steers exhaled air toward the slot to reduce rebreathing",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "steers exhaled air toward the slot to reduce rebreathing",
+      "originalText": "steers exhaled air toward the slot to reduce rebreathing"
+    },
+    {
+      "id": "index-clearing-after-surfacing-105",
+      "text": "Clearing after surfacing",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Clearing after surfacing",
+      "originalText": "Clearing after surfacing"
+    },
+    {
+      "id": "index-hard-blast-clear-106",
+      "text": "Hard blast clear",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Hard blast clear",
+      "originalText": "Hard blast clear"
+    },
+    {
+      "id": "index-blast-clear-helped-by-purge-valve-107",
+      "text": "Blast clear, helped by purge valve",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Blast clear, helped by purge valve",
+      "originalText": "Blast clear, helped by purge valve"
+    },
+    {
+      "id": "index-purge-valve-for-seepage-108",
+      "text": "Purge valve for seepage",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Purge valve for seepage",
+      "originalText": "Purge valve for seepage"
+    },
+    {
+      "id": "index-self-draining-109",
+      "text": "Self-draining.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Self-draining.",
+      "originalText": "Self-draining."
+    },
+    {
+      "id": "index-water-falls-back-out-of-the-slot-110",
+      "text": "Water falls back out of the slot",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Water falls back out of the slot",
+      "originalText": "Water falls back out of the slot"
+    },
+    {
+      "id": "index-upkeep-111",
+      "text": "Upkeep",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Upkeep",
+      "originalText": "Upkeep"
+    },
+    {
+      "id": "index-rinse-112",
+      "text": "Rinse",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Rinse",
+      "originalText": "Rinse"
+    },
+    {
+      "id": "index-rinse-check-guard-113",
+      "text": "Rinse; check guard",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Rinse; check guard",
+      "originalText": "Rinse; check guard"
+    },
+    {
+      "id": "index-rinse-and-inspect-the-valve-after-each-use-114",
+      "text": "Rinse and inspect the valve after each use",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Rinse and inspect the valve after each use",
+      "originalText": "Rinse and inspect the valve after each use"
+    },
+    {
+      "id": "index-rinse-115",
+      "text": "Rinse",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Rinse",
+      "originalText": "Rinse"
+    },
+    {
+      "id": "index-nothing-to-inspect-or-replace-116",
+      "text": ". Nothing to inspect or replace",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ". Nothing to inspect or replace",
+      "originalText": ". Nothing to inspect or replace"
+    },
+    {
+      "id": "index-hydrodynamic-profile-117",
+      "text": "Hydrodynamic profile",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Hydrodynamic profile",
+      "originalText": "Hydrodynamic profile"
+    },
+    {
+      "id": "index-round-tube-118",
+      "text": "Round tube",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Round tube",
+      "originalText": "Round tube"
+    },
+    {
+      "id": "index-round-tube-with-guard-head-119",
+      "text": "Round tube with guard head",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Round tube with guard head",
+      "originalText": "Round tube with guard head"
+    },
+    {
+      "id": "index-bulky-valve-head-120",
+      "text": "Bulky valve head",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Bulky valve head",
+      "originalText": "Bulky valve head"
+    },
+    {
+      "id": "index-dorsal-fin-shape-121",
+      "text": "Dorsal-fin shape",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Dorsal-fin shape",
+      "originalText": "Dorsal-fin shape"
+    },
+    {
+      "id": "index-with-concave-convex-sides-contoured-to-the-he-122",
+      "text": "with concave/convex sides contoured to the head",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "with concave/convex sides contoured to the head",
+      "originalText": "with concave/convex sides contoured to the head"
+    },
+    {
+      "id": "index-the-comparison-describes-typical-designs-in-e-123",
+      "text": "The comparison describes typical designs in each category; individual products vary. Dorsal AQ characteristics are as described in U.S. Patent 10,549,829.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The comparison describes typical designs in each category; individual products vary. Dorsal AQ characteristics are as described in U.S. Patent 10,549,829.",
+      "originalText": "The comparison describes typical designs in each category; individual products vary. Dorsal AQ characteristics are as described in U.S. Patent 10,549,829."
+    },
+    {
+      "id": "index-how-it-works-124",
+      "text": "How it works",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "How it works",
+      "originalText": "How it works"
+    },
+    {
+      "id": "index-how-title-125",
+      "text": "A 500-year-old principle, in the shape of a fin",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "A 500-year-old principle, in the shape of a fin",
+      "originalText": "A 500-year-old principle, in the shape of a fin"
+    },
+    {
+      "id": "index-in-1535-guglielmo-de-lorena-dove-in-a-126",
+      "text": "In 1535, Guglielmo de Lorena dove in a",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "In 1535, Guglielmo de Lorena dove in a",
+      "originalText": "In 1535, Guglielmo de Lorena dove in a"
+    },
+    {
+      "id": "index-diving-bell-127",
+      "text": "diving bell",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "diving bell",
+      "originalText": "diving bell"
+    },
+    {
+      "id": "index-an-upside-down-chamber-that-stays-full-of-air-128",
+      "text": ": an upside-down chamber that stays full of air\n            because water can't push the air out. Dorsal AQ builds that principle into a fin-shaped housing at the top of the snorkel.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ": an upside-down chamber that stays full of air\n            because water can't push the air out. Dorsal AQ builds that principle into a fin-shaped housing at the top of the snorkel.",
+      "originalText": ": an upside-down chamber that stays full of air\n            because water can't push the air out. Dorsal AQ builds that principle into a fin-shaped housing at the top of the snorkel."
+    },
+    {
+      "id": "index-patent-fig-9-at-the-surface-130",
+      "text": "Patent Fig. 9: at the surface",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent Fig. 9: at the surface",
+      "originalText": "Patent Fig. 9: at the surface"
+    },
+    {
+      "id": "index-1-131",
+      "text": "1",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "1",
+      "originalText": "1"
+    },
+    {
+      "id": "index-at-the-surface-air-flows-freely-132",
+      "text": "At the surface, air flows freely",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "At the surface, air flows freely",
+      "originalText": "At the surface, air flows freely"
+    },
+    {
+      "id": "index-air-enters-through-a-slot-in-the-flat-bottom-133",
+      "text": "Air enters through a slot in the flat bottom edge of the fin. The tube's opening is high inside the closed housing, so splash, spray and rain can't fall in.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Air enters through a slot in the flat bottom edge of the fin. The tube's opening is high inside the closed housing, so splash, spray and rain can't fall in.",
+      "originalText": "Air enters through a slot in the flat bottom edge of the fin. The tube's opening is high inside the closed housing, so splash, spray and rain can't fall in."
+    },
+    {
+      "id": "index-patent-fig-10-fully-submerged-135",
+      "text": "Patent Fig. 10: fully submerged",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent Fig. 10: fully submerged",
+      "originalText": "Patent Fig. 10: fully submerged"
+    },
+    {
+      "id": "index-2-136",
+      "text": "2",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "2",
+      "originalText": "2"
+    },
+    {
+      "id": "index-submerged-air-is-trapped-137",
+      "text": "Submerged, air is trapped",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Submerged, air is trapped",
+      "originalText": "Submerged, air is trapped"
+    },
+    {
+      "id": "index-when-the-housing-goes-under-water-can-rise-on-138",
+      "text": "When the housing goes under, water can rise only partway inside. The trapped air compresses slightly but stays around the tube opening and keeps water out.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "When the housing goes under, water can rise only partway inside. The trapped air compresses slightly but stays around the tube opening and keeps water out.",
+      "originalText": "When the housing goes under, water can rise only partway inside. The trapped air compresses slightly but stays around the tube opening and keeps water out."
+    },
+    {
+      "id": "index-patent-fig-4-cutaway-of-the-housing-140",
+      "text": "Patent Fig. 4: cutaway of the housing",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent Fig. 4: cutaway of the housing",
+      "originalText": "Patent Fig. 4: cutaway of the housing"
+    },
+    {
+      "id": "index-3-141",
+      "text": "3",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "3",
+      "originalText": "3"
+    },
+    {
+      "id": "index-surfacing-it-drains-itself-142",
+      "text": "Surfacing, it drains itself",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Surfacing, it drains itself",
+      "originalText": "Surfacing, it drains itself"
+    },
+    {
+      "id": "index-water-falls-back-out-of-the-slot-and-the-air-143",
+      "text": "Water falls back out of the slot and the air pocket is still in place. A slanted tube opening directs exhaled air toward the slot so it isn't rebreathed.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Water falls back out of the slot and the air pocket is still in place. A slanted tube opening directs exhaled air toward the slot so it isn't rebreathed.",
+      "originalText": "Water falls back out of the slot and the air pocket is still in place. A slanted tube opening directs exhaled air toward the slot so it isn't rebreathed."
+    },
+    {
+      "id": "index-show-detail-145",
+      "text": "Show detail:",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Show detail:",
+      "originalText": "Show detail:"
+    },
+    {
+      "id": "index-1-146",
+      "text": "1",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "1",
+      "originalText": "1"
+    },
+    {
+      "id": "index-fin-shaped-housing-147",
+      "text": ", fin-shaped housing",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ", fin-shaped housing",
+      "originalText": ", fin-shaped housing"
+    },
+    {
+      "id": "index-show-detail-148",
+      "text": "Show detail:",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Show detail:",
+      "originalText": "Show detail:"
+    },
+    {
+      "id": "index-2-149",
+      "text": "2",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "2",
+      "originalText": "2"
+    },
+    {
+      "id": "index-the-air-slot-150",
+      "text": ", the air slot",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ", the air slot",
+      "originalText": ", the air slot"
+    },
+    {
+      "id": "index-show-detail-151",
+      "text": "Show detail:",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Show detail:",
+      "originalText": "Show detail:"
+    },
+    {
+      "id": "index-3-152",
+      "text": "3",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "3",
+      "originalText": "3"
+    },
+    {
+      "id": "index-raised-tube-opening-153",
+      "text": ", raised tube opening",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ", raised tube opening",
+      "originalText": ", raised tube opening"
+    },
+    {
+      "id": "index-show-detail-154",
+      "text": "Show detail:",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Show detail:",
+      "originalText": "Show detail:"
+    },
+    {
+      "id": "index-4-155",
+      "text": "4",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "4",
+      "originalText": "4"
+    },
+    {
+      "id": "index-no-valve-156",
+      "text": ", no valve",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ", no valve",
+      "originalText": ", no valve"
+    },
+    {
+      "id": "index-anatomy-157",
+      "text": "Anatomy",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Anatomy",
+      "originalText": "Anatomy"
+    },
+    {
+      "id": "anatomy-title",
+      "text": "Four design elements",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Four design elements",
+      "originalText": "Four design elements"
+    },
+    {
+      "id": "index-select-a-number-on-the-photo-or-in-the-list-159",
+      "text": "Select a number on the photo or in the list.",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Select a number on the photo or in the list.",
+      "originalText": "Select a number on the photo or in the list."
+    },
+    {
+      "id": "index-1-160",
+      "text": "1",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "1",
+      "originalText": "1"
+    },
+    {
+      "id": "index-fin-shaped-housing-161",
+      "text": "Fin-shaped housing",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Fin-shaped housing",
+      "originalText": "Fin-shaped housing"
+    },
+    {
+      "id": "index-hs-1-detail-162",
+      "text": "A solid, impermeable shell with an angled front edge, a flat horizontal bottom edge and a curved rear edge. One side is concave and the other convex, so it follows the contour of the user's head.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "A solid, impermeable shell with an angled front edge, a flat horizontal bottom edge and a curved rear edge. One side is concave and the other convex, so it follows the contour of the user's head.",
+      "originalText": "A solid, impermeable shell with an angled front edge, a flat horizontal bottom edge and a curved rear edge. One side is concave and the other convex, so it follows the contour of the user's head."
+    },
+    {
+      "id": "index-2-163",
+      "text": "2",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "2",
+      "originalText": "2"
+    },
+    {
+      "id": "index-horizontal-air-slot-164",
+      "text": "Horizontal air slot",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Horizontal air slot",
+      "originalText": "Horizontal air slot"
+    },
+    {
+      "id": "index-hs-2-detail-165",
+      "text": "The only inlet: a narrow horizontal slot along the fin's flat bottom edge, parallel to the water surface (see the close-up photo). In one embodiment it is about 1–2 in. long and 0.25–0.5 in. wide. Underwater it is the only path for water, which can rise only partway before the trapped air stops it.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The only inlet: a narrow horizontal slot along the fin's flat bottom edge, parallel to the water surface (see the close-up photo). In one embodiment it is about 1–2 in. long and 0.25–0.5 in. wide. Underwater it is the only path for water, which can rise only partway before the trapped air stops it.",
+      "originalText": "The only inlet: a narrow horizontal slot along the fin's flat bottom edge, parallel to the water surface (see the close-up photo). In one embodiment it is about 1–2 in. long and 0.25–0.5 in. wide. Underwater it is the only path for water, which can rise only partway before the trapped air stops it."
+    },
+    {
+      "id": "index-3-166",
+      "text": "3",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "3",
+      "originalText": "3"
+    },
+    {
+      "id": "index-raised-slanted-tube-opening-167",
+      "text": "Raised, slanted tube opening",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Raised, slanted tube opening",
+      "originalText": "Raised, slanted tube opening"
+    },
+    {
+      "id": "index-hs-3-detail-168",
+      "text": "The breathing tube ends high inside the housing, in the air pocket, about three inches above the slot in one embodiment. Its angled tip steers exhaled air toward the slot.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The breathing tube ends high inside the housing, in the air pocket, about three inches above the slot in one embodiment. Its angled tip steers exhaled air toward the slot.",
+      "originalText": "The breathing tube ends high inside the housing, in the air pocket, about three inches above the slot in one embodiment. Its angled tip steers exhaled air toward the slot."
+    },
+    {
+      "id": "index-4-169",
+      "text": "4",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "4",
+      "originalText": "4"
+    },
+    {
+      "id": "index-no-valve-no-moving-parts-170",
+      "text": "No valve, no moving parts",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "No valve, no moving parts",
+      "originalText": "No valve, no moving parts"
+    },
+    {
+      "id": "index-hs-4-detail-171",
+      "text": "Conventional dry snorkels depend on a floating valve. Dorsal AQ relies only on air pressure and geometry, so there's nothing to clog, stick or wear out, and nothing narrowing the airway.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Conventional dry snorkels depend on a floating valve. Dorsal AQ relies only on air pressure and geometry, so there's nothing to clog, stick or wear out, and nothing narrowing the airway.",
+      "originalText": "Conventional dry snorkels depend on a floating valve. Dorsal AQ relies only on air pressure and geometry, so there's nothing to clog, stick or wear out, and nothing narrowing the airway."
+    },
+    {
+      "id": "index-show-detail-173",
+      "text": "Show detail:",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Show detail:",
+      "originalText": "Show detail:"
+    },
+    {
+      "id": "index-2-174",
+      "text": "2",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "2",
+      "originalText": "2"
+    },
+    {
+      "id": "index-the-air-slot-175",
+      "text": ", the air slot",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ", the air slot",
+      "originalText": ", the air slot"
+    },
+    {
+      "id": "index-close-up-of-the-prototype-the-horizontal-air-176",
+      "text": "Close-up of the prototype: the horizontal air slot (2) along the fin's bottom edge",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Close-up of the prototype: the horizontal air slot (2) along the fin's bottom edge",
+      "originalText": "Close-up of the prototype: the horizontal air slot (2) along the fin's bottom edge"
+    },
+    {
+      "id": "index-your-browser-does-not-support-html5-video-178",
+      "text": "Your browser does not support HTML5 video.",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Your browser does not support HTML5 video.",
+      "originalText": "Your browser does not support HTML5 video."
+    },
+    {
+      "id": "index-open-the-demonstration-video-179",
+      "text": "Open the demonstration video",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Open the demonstration video",
+      "originalText": "Open the demonstration video"
+    },
+    {
+      "id": "index-text-180",
+      "text": ".",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ".",
+      "originalText": "."
+    },
+    {
+      "id": "index-underwater-demonstration-17-seconds-play-to-w-181",
+      "text": "Underwater demonstration · 17 seconds · Play to watch",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Underwater demonstration · 17 seconds · Play to watch",
+      "originalText": "Underwater demonstration · 17 seconds · Play to watch"
+    },
+    {
+      "id": "index-intellectual-property-182",
+      "text": "Intellectual property",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Intellectual property",
+      "originalText": "Intellectual property"
+    },
+    {
+      "id": "index-patent-title-183",
+      "text": "The patent at a glance",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The patent at a glance",
+      "originalText": "The patent at a glance"
+    },
+    {
+      "id": "index-bibliographic-data-184",
+      "text": "Bibliographic data",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Bibliographic data",
+      "originalText": "Bibliographic data"
+    },
+    {
+      "id": "index-patent-185",
+      "text": "Patent",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent",
+      "originalText": "Patent"
+    },
+    {
+      "id": "index-u-s-10-549-829-b1-186",
+      "text": "U.S. 10,549,829 B1",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "U.S. 10,549,829 B1",
+      "originalText": "U.S. 10,549,829 B1"
+    },
+    {
+      "id": "index-title-187",
+      "text": "Title",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Title",
+      "originalText": "Title"
+    },
+    {
+      "id": "index-snorkel-system-188",
+      "text": "Snorkel System",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Snorkel System",
+      "originalText": "Snorkel System"
+    },
+    {
+      "id": "index-application-189",
+      "text": "Application",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Application",
+      "originalText": "Application"
+    },
+    {
+      "id": "index-16-164-063-filed-oct-18-2018-190",
+      "text": "16/164,063, filed Oct. 18, 2018",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "16/164,063, filed Oct. 18, 2018",
+      "originalText": "16/164,063, filed Oct. 18, 2018"
+    },
+    {
+      "id": "index-issued-191",
+      "text": "Issued",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Issued",
+      "originalText": "Issued"
+    },
+    {
+      "id": "index-feb-4-2020-192",
+      "text": "Feb. 4, 2020",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Feb. 4, 2020",
+      "originalText": "Feb. 4, 2020"
+    },
+    {
+      "id": "index-term-adjustment-193",
+      "text": "Term adjustment",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Term adjustment",
+      "originalText": "Term adjustment"
+    },
+    {
+      "id": "index-27-days-35-u-s-c-154-b-194",
+      "text": "27 days (35 U.S.C. 154(b))",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "27 days (35 U.S.C. 154(b))",
+      "originalText": "27 days (35 U.S.C. 154(b))"
+    },
+    {
+      "id": "index-inventors-195",
+      "text": "Inventors",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Inventors",
+      "originalText": "Inventors"
+    },
+    {
+      "id": "index-anthony-vinokur-pavel-flider-galina-levinson-196",
+      "text": "Anthony Vinokur, Pavel Flider, Galina Levinson",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Anthony Vinokur, Pavel Flider, Galina Levinson",
+      "originalText": "Anthony Vinokur, Pavel Flider, Galina Levinson"
+    },
+    {
+      "id": "index-classification-197",
+      "text": "Classification",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Classification",
+      "originalText": "Classification"
+    },
+    {
+      "id": "index-cpc-b63c-11-205-198",
+      "text": "CPC B63C 11/205",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "CPC B63C 11/205",
+      "originalText": "CPC B63C 11/205"
+    },
+    {
+      "id": "index-claims-199",
+      "text": "Claims",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Claims",
+      "originalText": "Claims"
+    },
+    {
+      "id": "index-15-independent-1-8-14-200",
+      "text": "15 (independent: 1, 8, 14)",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "15 (independent: 1, 8, 14)",
+      "originalText": "15 (independent: 1, 8, 14)"
+    },
+    {
+      "id": "index-status-201",
+      "text": "Status",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Status",
+      "originalText": "Status"
+    },
+    {
+      "id": "index-active-3-5-year-maintenance-fee-paid-july-24-202",
+      "text": "Active. 3.5-year maintenance fee paid July 24, 2023",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Active. 3.5-year maintenance fee paid July 24, 2023",
+      "originalText": "Active. 3.5-year maintenance fee paid July 24, 2023"
+    },
+    {
+      "id": "index-estimated-expiry-203",
+      "text": "Estimated expiry",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Estimated expiry",
+      "originalText": "Estimated expiry"
+    },
+    {
+      "id": "index-nov-2038-if-remaining-maintenance-fees-are-pa-204",
+      "text": "Nov. 2038, if remaining maintenance fees are paid",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Nov. 2038, if remaining maintenance fees are paid",
+      "originalText": "Nov. 2038, if remaining maintenance fees are paid"
+    },
+    {
+      "id": "index-what-the-claims-cover-in-plain-language-205",
+      "text": "What the claims cover, in plain language",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "What the claims cover, in plain language",
+      "originalText": "What the claims cover, in plain language"
+    },
+    {
+      "id": "index-a-snorkel-with-a-206",
+      "text": "A snorkel with a",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "A snorkel with a",
+      "originalText": "A snorkel with a"
+    },
+    {
+      "id": "index-housing-around-the-breathing-tube-s-upper-ope-207",
+      "text": "housing around the breathing tube's upper opening",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "housing around the breathing tube's upper opening",
+      "originalText": "housing around the breathing tube's upper opening"
+    },
+    {
+      "id": "index-and-a-208",
+      "text": "and a",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "and a",
+      "originalText": "and a"
+    },
+    {
+      "id": "index-slot-in-the-housing-209",
+      "text": "slot in the housing",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "slot in the housing",
+      "originalText": "slot in the housing"
+    },
+    {
+      "id": "index-that-is-horizontal-when-in-use-210",
+      "text": "that is horizontal when in use.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "that is horizontal when in use.",
+      "originalText": "that is horizontal when in use."
+    },
+    {
+      "id": "index-the-housing-and-slot-together-211",
+      "text": "The housing and slot together",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The housing and slot together",
+      "originalText": "The housing and slot together"
+    },
+    {
+      "id": "index-trap-an-air-pocket-when-submerged-212",
+      "text": "trap an air pocket when submerged",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "trap an air pocket when submerged",
+      "originalText": "trap an air pocket when submerged"
+    },
+    {
+      "id": "index-with-the-tube-opening-positioned-inside-that-213",
+      "text": ", with the tube opening positioned inside that pocket.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ", with the tube opening positioned inside that pocket.",
+      "originalText": ", with the tube opening positioned inside that pocket."
+    },
+    {
+      "id": "index-the-housing-s-edges-form-the-214",
+      "text": "The housing's edges form the",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The housing's edges form the",
+      "originalText": "The housing's edges form the"
+    },
+    {
+      "id": "index-fin-profile-215",
+      "text": "fin profile",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "fin profile",
+      "originalText": "fin profile"
+    },
+    {
+      "id": "index-an-angled-edge-and-a-flat-horizontal-edge-wit-216",
+      "text": ": an angled edge and a flat horizontal edge, with the slot in the flat edge.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ": an angled edge and a flat horizontal edge, with the slot in the flat edge.",
+      "originalText": ": an angled edge and a flat horizontal edge, with the slot in the flat edge."
+    },
+    {
+      "id": "index-opposite-217",
+      "text": "Opposite",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Opposite",
+      "originalText": "Opposite"
+    },
+    {
+      "id": "index-concave-and-convex-surfaces-218",
+      "text": "concave and convex surfaces",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "concave and convex surfaces",
+      "originalText": "concave and convex surfaces"
+    },
+    {
+      "id": "index-shaped-to-conform-to-the-user-s-head-219",
+      "text": "shaped to conform to the user's head.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "shaped to conform to the user's head.",
+      "originalText": "shaped to conform to the user's head."
+    },
+    {
+      "id": "index-the-housing-volume-and-slot-to-opening-distan-220",
+      "text": "The housing volume and slot-to-opening distance are sized to",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The housing volume and slot-to-opening distance are sized to",
+      "originalText": "The housing volume and slot-to-opening distance are sized to"
+    },
+    {
+      "id": "index-keep-water-out-to-a-predefined-depth-221",
+      "text": "keep water out to a predefined depth",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "keep water out to a predefined depth",
+      "originalText": "keep water out to a predefined depth"
+    },
+    {
+      "id": "index-text-222",
+      "text": ".",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ".",
+      "originalText": "."
+    },
+    {
+      "id": "index-a-specific-embodiment-with-the-slot-223",
+      "text": "A specific embodiment with the slot",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "A specific embodiment with the slot",
+      "originalText": "A specific embodiment with the slot"
+    },
+    {
+      "id": "index-about-three-inches-below-the-opening-224",
+      "text": "about three inches below the opening",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "about three inches below the opening",
+      "originalText": "about three inches below the opening"
+    },
+    {
+      "id": "index-text-225",
+      "text": ".",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ".",
+      "originalText": "."
+    },
+    {
+      "id": "index-this-is-an-informal-summary-not-a-legal-inter-226",
+      "text": "This is an informal summary, not a legal interpretation. The issued claims control.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "This is an informal summary, not a legal interpretation. The issued claims control.",
+      "originalText": "This is an informal summary, not a legal interpretation. The issued claims control."
+    },
+    {
+      "id": "index-examined-against-existing-dry-snorkel-designs-227",
+      "text": "Examined against existing dry-snorkel designs",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Examined against existing dry-snorkel designs",
+      "originalText": "Examined against existing dry-snorkel designs"
+    },
+    {
+      "id": "index-the-patent-issued-after-examination-against-e-228",
+      "text": "The patent issued after examination against earlier snorkel patents and publications in the same class (B63C 11/205), including references to Monnich, Pan, Kawashima, Christianson, Wheelwright, McCarthy and Shiue, as well as the inventors' own earlier work (U.S. 6,513,520).",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The patent issued after examination against earlier snorkel patents and publications in the same class (B63C 11/205), including references to Monnich, Pan, Kawashima, Christianson, Wheelwright, McCarthy and Shiue, as well as the inventors' own earlier work (U.S. 6,513,520).",
+      "originalText": "The patent issued after examination against earlier snorkel patents and publications in the same class (B63C 11/205), including references to Monnich, Pan, Kawashima, Christianson, Wheelwright, McCarthy and Shiue, as well as the inventors' own earlier work (U.S. 6,513,520)."
+    },
+    {
+      "id": "index-for-manufacturers-229",
+      "text": "For manufacturers",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "For manufacturers",
+      "originalText": "For manufacturers"
+    },
+    {
+      "id": "index-mfg-title-230",
+      "text": "Why it makes sense to build",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Why it makes sense to build",
+      "originalText": "Why it makes sense to build"
+    },
+    {
+      "id": "index-the-design-removes-the-most-complex-and-failu-231",
+      "text": "The design removes the most complex and failure-prone assembly in a dry snorkel and replaces it with a single shaped part.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The design removes the most complex and failure-prone assembly in a dry snorkel and replaces it with a single shaped part.",
+      "originalText": "The design removes the most complex and failure-prone assembly in a dry snorkel and replaces it with a single shaped part."
+    },
+    {
+      "id": "index-fewer-parts-232",
+      "text": "Fewer parts",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Fewer parts",
+      "originalText": "Fewer parts"
+    },
+    {
+      "id": "index-no-float-valve-seat-cage-hinge-or-spring-in-t-233",
+      "text": "No float, valve seat, cage, hinge or spring in the dry top. Fewer components mean simpler assembly and fewer quality-control checkpoints.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "No float, valve seat, cage, hinge or spring in the dry top. Fewer components mean simpler assembly and fewer quality-control checkpoints.",
+      "originalText": "No float, valve seat, cage, hinge or spring in the dry top. Fewer components mean simpler assembly and fewer quality-control checkpoints."
+    },
+    {
+      "id": "index-simple-tooling-234",
+      "text": "Simple tooling",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Simple tooling",
+      "originalText": "Simple tooling"
+    },
+    {
+      "id": "index-the-housing-is-a-hollow-valve-free-shell-a-sh-235",
+      "text": "The housing is a hollow, valve-free shell, a shape suited to conventional plastic molding processes such as blow molding.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The housing is a hollow, valve-free shell, a shape suited to conventional plastic molding processes such as blow molding.",
+      "originalText": "The housing is a hollow, valve-free shell, a shape suited to conventional plastic molding processes such as blow molding."
+    },
+    {
+      "id": "index-lower-failure-risk-236",
+      "text": "Lower failure risk",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Lower failure risk",
+      "originalText": "Lower failure risk"
+    },
+    {
+      "id": "index-valve-sticking-and-wear-are-the-classic-dry-s-237",
+      "text": "Valve sticking and wear are the classic dry-snorkel complaint. With no valve, that failure mode and its returns are designed out.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Valve sticking and wear are the classic dry-snorkel complaint. With no valve, that failure mode and its returns are designed out.",
+      "originalText": "Valve sticking and wear are the classic dry-snorkel complaint. With no valve, that failure mode and its returns are designed out."
+    },
+    {
+      "id": "index-instantly-recognizable-238",
+      "text": "Instantly recognizable",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Instantly recognizable",
+      "originalText": "Instantly recognizable"
+    },
+    {
+      "id": "index-the-dorsal-fin-silhouette-stands-apart-on-the-239",
+      "text": "The dorsal-fin silhouette stands apart on the shelf and offers a large, flat surface for molded or printed branding.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The dorsal-fin silhouette stands apart on the shelf and offers a large, flat surface for molded or printed branding.",
+      "originalText": "The dorsal-fin silhouette stands apart on the shelf and offers a large, flat surface for molded or printed branding."
+    },
+    {
+      "id": "index-working-prototype-240",
+      "text": "Working prototype",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Working prototype",
+      "originalText": "Working prototype"
+    },
+    {
+      "id": "index-outer-face-with-the-air-slot-at-the-fin-s-bot-242",
+      "text": "Outer face, with the air slot at the fin's bottom edge",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Outer face, with the air slot at the fin's bottom edge",
+      "originalText": "Outer face, with the air slot at the fin's bottom edge"
+    },
+    {
+      "id": "index-inner-head-side-face-244",
+      "text": "Inner (head-side) face",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Inner (head-side) face",
+      "originalText": "Inner (head-side) face"
+    },
+    {
+      "id": "index-slim-swept-back-side-profile-246",
+      "text": "Slim, swept-back side profile",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Slim, swept-back side profile",
+      "originalText": "Slim, swept-back side profile"
+    },
+    {
+      "id": "index-as-an-engineer-i-knew-that-light-plastic-valv-248",
+      "text": "“As an engineer, I knew that light plastic valve, with no spring and moved only by its own buoyancy, was the Achilles' heel of every dry snorkel. Any degradation in its fit means failure. So I removed it and used plain air to block the water.”",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "“As an engineer, I knew that light plastic valve, with no spring and moved only by its own buoyancy, was the Achilles' heel of every dry snorkel. Any degradation in its fit means failure. So I removed it and used plain air to block the water.”",
+      "originalText": "“As an engineer, I knew that light plastic valve, with no spring and moved only by its own buoyancy, was the Achilles' heel of every dry snorkel. Any degradation in its fit means failure. So I removed it and used plain air to block the water.”"
+    },
+    {
+      "id": "index-anthony-vinokur-249",
+      "text": "Anthony Vinokur",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Anthony Vinokur",
+      "originalText": "Anthony Vinokur"
+    },
+    {
+      "id": "index-co-inventor-u-s-patent-10-549-829-250",
+      "text": ", co-inventor, U.S. Patent 10,549,829",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ", co-inventor, U.S. Patent 10,549,829",
+      "originalText": ", co-inventor, U.S. Patent 10,549,829"
+    },
+    {
+      "id": "index-faq-251",
+      "text": "FAQ",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "FAQ",
+      "originalText": "FAQ"
+    },
+    {
+      "id": "index-faq-title-252",
+      "text": "Questions from manufacturers and licensees",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Questions from manufacturers and licensees",
+      "originalText": "Questions from manufacturers and licensees"
+    },
+    {
+      "id": "index-faq-1-btn-253",
+      "text": "How is this different from the dry snorkels already on the market?",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "How is this different from the dry snorkels already on the market?",
+      "originalText": "How is this different from the dry snorkels already on the market?"
+    },
+    {
+      "id": "index-existing-dry-snorkels-seal-the-tube-mechanica-254",
+      "text": "Existing dry snorkels seal the tube mechanically with a buoyant float valve. Dorsal AQ has no valve. Its closed, fin-shaped housing holds a pocket of air around the tube opening whenever it's submerged, so water is kept out by air pressure and geometry, with no moving parts.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Existing dry snorkels seal the tube mechanically with a buoyant float valve. Dorsal AQ has no valve. Its closed, fin-shaped housing holds a pocket of air around the tube opening whenever it's submerged, so water is kept out by air pressure and geometry, with no moving parts.",
+      "originalText": "Existing dry snorkels seal the tube mechanically with a buoyant float valve. Dorsal AQ has no valve. Its closed, fin-shaped housing holds a pocket of air around the tube opening whenever it's submerged, so water is kept out by air pressure and geometry, with no moving parts."
+    },
+    {
+      "id": "index-faq-2-btn-255",
+      "text": "Is the patent in force?",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Is the patent in force?",
+      "originalText": "Is the patent in force?"
+    },
+    {
+      "id": "index-yes-u-s-patent-10-549-829-issued-february-4-2-256",
+      "text": "Yes. U.S. Patent 10,549,829 issued February 4, 2020, and its status is active. The 3.5-year maintenance fee was paid on time on July 24, 2023. The next (7.5-year) fee window opens in February 2027.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Yes. U.S. Patent 10,549,829 issued February 4, 2020, and its status is active. The 3.5-year maintenance fee was paid on time on July 24, 2023. The next (7.5-year) fee window opens in February 2027.",
+      "originalText": "Yes. U.S. Patent 10,549,829 issued February 4, 2020, and its status is active. The 3.5-year maintenance fee was paid on time on July 24, 2023. The next (7.5-year) fee window opens in February 2027."
+    },
+    {
+      "id": "index-faq-3-btn-257",
+      "text": "Can it work with our existing snorkel components?",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Can it work with our existing snorkel components?",
+      "originalText": "Can it work with our existing snorkel components?"
+    },
+    {
+      "id": "index-the-innovation-is-in-the-top-housing-the-prot-258",
+      "text": "The innovation is in the top housing. The prototype top joins the breathing tube at a simple fitting, and the rest of the snorkel (mouthpiece, flexible lower tube, purge valve, mask keeper) can follow conventional designs. That makes it a candidate for adding to an existing product line.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The innovation is in the top housing. The prototype top joins the breathing tube at a simple fitting, and the rest of the snorkel (mouthpiece, flexible lower tube, purge valve, mask keeper) can follow conventional designs. That makes it a candidate for adding to an existing product line.",
+      "originalText": "The innovation is in the top housing. The prototype top joins the breathing tube at a simple fitting, and the rest of the snorkel (mouthpiece, flexible lower tube, purge valve, mask keeper) can follow conventional designs. That makes it a candidate for adding to an existing product line."
+    },
+    {
+      "id": "index-faq-4-btn-259",
+      "text": "What stage of development is it at?",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "What stage of development is it at?",
+      "originalText": "What stage of development is it at?"
+    },
+    {
+      "id": "index-the-patent-has-issued-and-working-prototypes-260",
+      "text": "The patent has issued and working prototypes have been built (shown on this page). Technical details and prototype evaluation can be discussed with qualified parties, under a non-disclosure agreement where appropriate.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The patent has issued and working prototypes have been built (shown on this page). Technical details and prototype evaluation can be discussed with qualified parties, under a non-disclosure agreement where appropriate.",
+      "originalText": "The patent has issued and working prototypes have been built (shown on this page). Technical details and prototype evaluation can be discussed with qualified parties, under a non-disclosure agreement where appropriate."
+    },
+    {
+      "id": "index-faq-5-btn-261",
+      "text": "What kinds of agreements are you open to?",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "What kinds of agreements are you open to?",
+      "originalText": "What kinds of agreements are you open to?"
+    },
+    {
+      "id": "index-the-inventors-welcome-conversations-about-exc-262",
+      "text": "The inventors welcome conversations about exclusive or non-exclusive licensing, manufacturing partnerships, and outright patent acquisition. Use the inquiry form below to start.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The inventors welcome conversations about exclusive or non-exclusive licensing, manufacturing partnerships, and outright patent acquisition. Use the inquiry form below to start.",
+      "originalText": "The inventors welcome conversations about exclusive or non-exclusive licensing, manufacturing partnerships, and outright patent acquisition. Use the inquiry form below to start."
+    },
+    {
+      "id": "index-licensing-manufacturing-263",
+      "text": "Licensing & manufacturing",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Licensing &amp; manufacturing",
+      "originalText": "Licensing & manufacturing"
+    },
+    {
+      "id": "index-contact-title-264",
+      "text": "Interested in bringing Dorsal AQ to market?",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Interested in bringing Dorsal AQ to market?",
+      "originalText": "Interested in bringing Dorsal AQ to market?"
+    },
+    {
+      "id": "index-this-page-is-for-information-only-nothing-her-265",
+      "text": "This page is for information only; nothing here is offered for retail sale. If you're a manufacturer, brand or investor, we'd be glad to talk.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "This page is for information only; nothing here is offered for retail sale. If you're a manufacturer, brand or investor, we'd be glad to talk.",
+      "originalText": "This page is for information only; nothing here is offered for retail sale. If you're a manufacturer, brand or investor, we'd be glad to talk."
+    },
+    {
+      "id": "index-exclusive-or-non-exclusive-licensing-266",
+      "text": "Exclusive or non-exclusive licensing",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Exclusive or non-exclusive licensing",
+      "originalText": "Exclusive or non-exclusive licensing"
+    },
+    {
+      "id": "index-manufacturing-partnership-267",
+      "text": "Manufacturing partnership",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Manufacturing partnership",
+      "originalText": "Manufacturing partnership"
+    },
+    {
+      "id": "index-patent-acquisition-268",
+      "text": "Patent acquisition",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent acquisition",
+      "originalText": "Patent acquisition"
+    },
+    {
+      "id": "index-prefer-email-269",
+      "text": "Prefer email?",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Prefer email?",
+      "originalText": "Prefer email?"
+    },
+    {
+      "id": "index-anthony-dorsalaq-dev-270",
+      "text": "anthony@dorsalaq.dev",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "anthony@dorsalaq.dev",
+      "originalText": "anthony@dorsalaq.dev"
+    },
+    {
+      "id": "index-leave-this-empty-271",
+      "text": "Leave this empty:",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Leave this empty:",
+      "originalText": "Leave this empty:"
+    },
+    {
+      "id": "index-inquiry-title-272",
+      "text": "Send an inquiry",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Send an inquiry",
+      "originalText": "Send an inquiry"
+    },
+    {
+      "id": "index-your-name-273",
+      "text": "Your name",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Your name",
+      "originalText": "Your name"
+    },
+    {
+      "id": "index-required-274",
+      "text": "Required",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Required",
+      "originalText": "Required"
+    },
+    {
+      "id": "index-please-enter-your-name-275",
+      "text": "Please enter your name.",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Please enter your name.",
+      "originalText": "Please enter your name."
+    },
+    {
+      "id": "index-company-276",
+      "text": "Company",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Company",
+      "originalText": "Company"
+    },
+    {
+      "id": "index-optional-277",
+      "text": "Optional",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Optional",
+      "originalText": "Optional"
+    },
+    {
+      "id": "index-work-email-278",
+      "text": "Work email",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Work email",
+      "originalText": "Work email"
+    },
+    {
+      "id": "index-required-279",
+      "text": "Required",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Required",
+      "originalText": "Required"
+    },
+    {
+      "id": "index-please-enter-a-valid-email-address-like-name-280",
+      "text": "Please enter a valid email address, like name@company.com.",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Please enter a valid email address, like name@company.com.",
+      "originalText": "Please enter a valid email address, like name@company.com."
+    },
+    {
+      "id": "index-area-of-interest-281",
+      "text": "Area of interest",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Area of interest",
+      "originalText": "Area of interest"
+    },
+    {
+      "id": "index-optional-282",
+      "text": "Optional",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Optional",
+      "originalText": "Optional"
+    },
+    {
+      "id": "index-choose-one-283",
+      "text": "Choose one",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Choose one",
+      "originalText": "Choose one"
+    },
+    {
+      "id": "index-exclusive-license-284",
+      "text": "Exclusive license",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Exclusive license",
+      "originalText": "Exclusive license"
+    },
+    {
+      "id": "index-non-exclusive-license-285",
+      "text": "Non-exclusive license",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Non-exclusive license",
+      "originalText": "Non-exclusive license"
+    },
+    {
+      "id": "index-manufacturing-partnership-286",
+      "text": "Manufacturing partnership",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Manufacturing partnership",
+      "originalText": "Manufacturing partnership"
+    },
+    {
+      "id": "index-patent-acquisition-287",
+      "text": "Patent acquisition",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent acquisition",
+      "originalText": "Patent acquisition"
+    },
+    {
+      "id": "index-other-general-information-288",
+      "text": "Other / general information",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Other / general information",
+      "originalText": "Other / general information"
+    },
+    {
+      "id": "index-message-289",
+      "text": "Message",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Message",
+      "originalText": "Message"
+    },
+    {
+      "id": "index-optional-290",
+      "text": "Optional",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Optional",
+      "originalText": "Optional"
+    },
+    {
+      "id": "index-send-inquiry-291",
+      "text": "Send Inquiry",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Send Inquiry",
+      "originalText": "Send Inquiry"
+    },
+    {
+      "id": "index-dorsal-293",
+      "text": "DORSAL",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "DORSAL",
+      "originalText": "DORSAL"
+    },
+    {
+      "id": "index-aq-294",
+      "text": "AQ",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "AQ",
+      "originalText": "AQ"
+    },
+    {
+      "id": "index-comparison-296",
+      "text": "Comparison",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Comparison",
+      "originalText": "Comparison"
+    },
+    {
+      "id": "index-how-it-works-297",
+      "text": "How It Works",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "How It Works",
+      "originalText": "How It Works"
+    },
+    {
+      "id": "index-patent-298",
+      "text": "Patent",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent",
+      "originalText": "Patent"
+    },
+    {
+      "id": "index-manufacturing-299",
+      "text": "Manufacturing",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Manufacturing",
+      "originalText": "Manufacturing"
+    },
+    {
+      "id": "index-faq-300",
+      "text": "FAQ",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "FAQ",
+      "originalText": "FAQ"
+    },
+    {
+      "id": "index-contact-301",
+      "text": "Contact",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Contact",
+      "originalText": "Contact"
+    },
+    {
+      "id": "index-privacy-policy-302",
+      "text": "Privacy Policy",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Privacy Policy",
+      "originalText": "Privacy Policy"
+    },
+    {
+      "id": "index-accessibility-303",
+      "text": "Accessibility",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Accessibility",
+      "originalText": "Accessibility"
+    },
+    {
+      "id": "index-contact-304",
+      "text": "Contact:",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Contact:",
+      "originalText": "Contact:"
+    },
+    {
+      "id": "index-anthony-vinokur-305",
+      "text": "Anthony Vinokur ·",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Anthony Vinokur &middot;",
+      "originalText": "Anthony Vinokur ·"
+    },
+    {
+      "id": "index-anthony-dorsalaq-dev-306",
+      "text": "anthony@dorsalaq.dev",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "anthony@dorsalaq.dev",
+      "originalText": "anthony@dorsalaq.dev"
+    },
+    {
+      "id": "index-patent-notice-307",
+      "text": "Patent notice:",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Patent notice:",
+      "originalText": "Patent notice:"
+    },
+    {
+      "id": "index-the-dorsal-aq-snorkel-design-is-protected-by-308",
+      "text": "The Dorsal AQ snorkel design is protected by",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "The Dorsal AQ snorkel design is protected by",
+      "originalText": "The Dorsal AQ snorkel design is protected by"
+    },
+    {
+      "id": "index-u-s-patent-no-10-549-829-b1-309",
+      "text": "U.S. Patent No. 10,549,829 B1",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "U.S. Patent No. 10,549,829 B1",
+      "originalText": "U.S. Patent No. 10,549,829 B1"
+    },
+    {
+      "id": "index-snorkel-system-issued-february-4-2020-invento-310",
+      "text": ", “Snorkel System,” issued February 4, 2020\n        (inventors A. Vinokur, P. Flider, G. Levinson). Unauthorized manufacture, use, sale or import of the patented\n        design is prohibited. This website is provided for information only and is not an offer for sale.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": ", “Snorkel System,” issued February 4, 2020\n        (inventors A. Vinokur, P. Flider, G. Levinson). Unauthorized manufacture, use, sale or import of the patented\n        design is prohibited. This website is provided for information only and is not an offer for sale.",
+      "originalText": ", “Snorkel System,” issued February 4, 2020\n        (inventors A. Vinokur, P. Flider, G. Levinson). Unauthorized manufacture, use, sale or import of the patented\n        design is prohibited. This website is provided for information only and is not an offer for sale."
+    },
+    {
+      "id": "index-text-311",
+      "text": "©",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "&copy;",
+      "originalText": "©"
+    },
+    {
+      "id": "index-year-312",
+      "text": "2026",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "2026",
+      "originalText": "2026"
+    },
+    {
+      "id": "index-dorsal-aq-all-rights-reserved-313",
+      "text": "Dorsal AQ. All rights reserved.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "text",
+      "original": "Dorsal AQ. All rights reserved.",
+      "originalText": "Dorsal AQ. All rights reserved."
+    },
+    {
+      "id": "assistant-dorsal-4",
+      "text": "DORSAL",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "DORSAL",
+      "originalText": "DORSAL"
+    },
+    {
+      "id": "assistant-aq-5",
+      "text": "AQ",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "AQ",
+      "originalText": "AQ"
+    },
+    {
+      "id": "assistant-back-to-website-6",
+      "text": "Back to website",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Back to website",
+      "originalText": "Back to website"
+    },
+    {
+      "id": "assistant-technology-and-licensing-7",
+      "text": "Technology and licensing",
+      "classification": "ordinary",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Technology and licensing",
+      "originalText": "Technology and licensing"
+    },
+    {
+      "id": "assistant-ask-dorsal-aq-8",
+      "text": "Ask Dorsal AQ",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Ask Dorsal AQ",
+      "originalText": "Ask Dorsal AQ"
+    },
+    {
+      "id": "assistant-explore-our-valve-free-snorkel-technology-pat-9",
+      "text": "Explore our valve-free snorkel technology,\n        patent information and licensing opportunities.",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Explore our valve-free snorkel technology,\n        patent information and licensing opportunities.",
+      "originalText": "Explore our valve-free snorkel technology,\n        patent information and licensing opportunities."
+    },
+    {
+      "id": "assistant-how-does-dorsal-aq-work-10",
+      "text": "How does Dorsal AQ work?",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "How does Dorsal AQ work?",
+      "originalText": "How does Dorsal AQ work?"
+    },
+    {
+      "id": "assistant-what-is-the-patent-number-11",
+      "text": "What is the patent number?",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "What is the patent number?",
+      "originalText": "What is the patent number?"
+    },
+    {
+      "id": "assistant-is-licensing-available-12",
+      "text": "Is licensing available?",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Is licensing available?",
+      "originalText": "Is licensing available?"
+    },
+    {
+      "id": "assistant-your-question-13",
+      "text": "Your question",
+      "classification": "ordinary",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Your question",
+      "originalText": "Your question"
+    },
+    {
+      "id": "assistant-character-count-15",
+      "text": "0 / 400 characters",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "0 / 400 characters",
+      "originalText": "0 / 400 characters"
+    },
+    {
+      "id": "assistant-submit-question-16",
+      "text": "Ask Dorsal AQ",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Ask Dorsal AQ",
+      "originalText": "Ask Dorsal AQ"
+    },
+    {
+      "id": "assistant-answer-heading-17",
+      "text": "Answer",
+      "classification": "ordinary",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Answer",
+      "originalText": "Answer"
+    },
+    {
+      "id": "assistant-sources-heading-18",
+      "text": "Retrieved references",
+      "classification": "ordinary",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Retrieved references",
+      "originalText": "Retrieved references"
+    },
+    {
+      "id": "assistant-important-information-19",
+      "text": "Important information",
+      "classification": "ordinary",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Important information",
+      "originalText": "Important information"
+    },
+    {
+      "id": "assistant-ai-generated-information-may-be-inaccurate-do-20",
+      "text": "AI-generated information may be inaccurate.\n          Do not use it for diving safety decisions.\n          Do not submit personal or confidential information.\n          Questions may be processed by an external AI provider.",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "AI-generated information may be inaccurate.\n          Do not use it for diving safety decisions.\n          Do not submit personal or confidential information.\n          Questions may be processed by an external AI provider.",
+      "originalText": "AI-generated information may be inaccurate.\n          Do not use it for diving safety decisions.\n          Do not submit personal or confidential information.\n          Questions may be processed by an external AI provider."
+    },
+    {
+      "id": "assistant-javascript-is-required-to-use-the-assistant-21",
+      "text": "JavaScript is required to use the assistant.",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "JavaScript is required to use the assistant.",
+      "originalText": "JavaScript is required to use the assistant."
+    },
+    {
+      "id": "assistant-dorsal-aq-u-s-patent-10-549-829-22",
+      "text": "Dorsal AQ · U.S. Patent 10,549,829",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "text",
+      "original": "Dorsal AQ &middot; U.S. Patent 10,549,829",
+      "originalText": "Dorsal AQ · U.S. Patent 10,549,829"
+    },
+    {
+      "id": "ai-lab-back-to-dorsal-aq-2",
+      "text": "Back to Dorsal AQ",
+      "classification": "ordinary",
+      "file": "ai-lab.html",
+      "kind": "text",
+      "original": "Back to Dorsal AQ",
+      "originalText": "Back to Dorsal AQ"
+    },
+    {
+      "id": "ai-lab-controlled-ai-evaluation-3",
+      "text": "Controlled AI evaluation",
+      "classification": "ordinary",
+      "file": "ai-lab.html",
+      "kind": "text",
+      "original": "Controlled AI evaluation",
+      "originalText": "Controlled AI evaluation"
+    },
+    {
+      "id": "ai-lab-this-experimental-feature-is-restricted-to-au-4",
+      "text": "This experimental feature is restricted to authorized evaluation operators. It is not a public question-answering service.",
+      "classification": "sensitive",
+      "file": "ai-lab.html",
+      "kind": "text",
+      "original": "This experimental feature is restricted to authorized evaluation operators. It is not a public question-answering service.",
+      "originalText": "This experimental feature is restricted to authorized evaluation operators. It is not a public question-answering service."
+    },
+    {
+      "id": "ai-lab-evaluators-run-authenticated-bounded-test-que-5",
+      "text": "Evaluators run authenticated, bounded test questions through the private operator CLI. No API credentials or evaluation tokens are entered into this webpage.",
+      "classification": "sensitive",
+      "file": "ai-lab.html",
+      "kind": "text",
+      "original": "Evaluators run authenticated, bounded test questions through the private operator CLI. No API credentials or evaluation tokens are entered into this webpage.",
+      "originalText": "Evaluators run authenticated, bounded test questions through the private operator CLI. No API credentials or evaluation tokens are entered into this webpage."
+    },
+    {
+      "id": "ai-lab-ai-responses-require-independent-factual-revi-6",
+      "text": "AI responses require independent factual review and must not be used for diving safety decisions or engineering guarantees.",
+      "classification": "sensitive",
+      "file": "ai-lab.html",
+      "kind": "text",
+      "original": "AI responses require independent factual review and must not be used for diving safety decisions or engineering guarantees.",
+      "originalText": "AI responses require independent factual review and must not be used for diving safety decisions or engineering guarantees."
+    },
+    {
+      "id": "index-dorsal-aq-valve-free-dry-snorkel-technology-u-1",
+      "text": "Dorsal AQ | Valve-Free Dry Snorkel Technology, U.S. Patent 10,549,829 (Licensing Information)",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "rawtext",
+      "original": "Dorsal AQ | Valve-Free Dry Snorkel Technology, U.S. Patent 10,549,829 (Licensing Information)",
+      "originalText": "Dorsal AQ | Valve-Free Dry Snorkel Technology, U.S. Patent 10,549,829 (Licensing Information)"
+    },
+    {
+      "id": "index-dorsal-aq-back-to-top-3",
+      "text": "Dorsal AQ, back to top",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Dorsal AQ, back to top",
+      "attribute": "aria-label",
+      "quote": "\"",
+      "originalText": "Dorsal AQ, back to top"
+    },
+    {
+      "id": "index-primary-6",
+      "text": "Primary",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Primary",
+      "attribute": "aria-label",
+      "quote": "\"",
+      "originalText": "Primary"
+    },
+    {
+      "id": "index-the-dorsal-aq-snorkel-a-matte-black-tube-risi-23",
+      "text": "The Dorsal AQ snorkel: a matte-black tube rising from a soft mouthpiece and flexible corrugated section to a wide, swept-back top shaped like a shark's dorsal fin, printed with the Dorsal AQ logo in red.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "The Dorsal AQ snorkel: a matte-black tube rising from a soft mouthpiece and flexible corrugated section to a wide, swept-back top shaped like a shark's dorsal fin, printed with the Dorsal AQ logo in red.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "The Dorsal AQ snorkel: a matte-black tube rising from a soft mouthpiece and flexible corrugated section to a wide, swept-back top shaped like a shark's dorsal fin, printed with the Dorsal AQ logo in red."
+    },
+    {
+      "id": "index-key-facts-26",
+      "text": "Key facts",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Key facts",
+      "attribute": "aria-label",
+      "quote": "\"",
+      "originalText": "Key facts"
+    },
+    {
+      "id": "index-patent-figure-9-line-drawing-of-the-snorkel-t-129",
+      "text": "Patent Figure 9: line drawing of the snorkel top above wavy water. The breathing tube's opening sits high inside the fin-shaped housing, and a slot opens along the housing's bottom edge.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Patent Figure 9: line drawing of the snorkel top above wavy water. The breathing tube's opening sits high inside the fin-shaped housing, and a slot opens along the housing's bottom edge.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Patent Figure 9: line drawing of the snorkel top above wavy water. The breathing tube's opening sits high inside the fin-shaped housing, and a slot opens along the housing's bottom edge."
+    },
+    {
+      "id": "index-patent-figure-10-the-same-snorkel-top-fully-b-134",
+      "text": "Patent Figure 10: the same snorkel top fully beneath the water's surface. A line inside the housing shows water rising only partway, with a trapped air pocket above it surrounding the tube opening.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Patent Figure 10: the same snorkel top fully beneath the water's surface. A line inside the housing shows water rising only partway, with a trapped air pocket above it surrounding the tube opening.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Patent Figure 10: the same snorkel top fully beneath the water's surface. A line inside the housing shows water rising only partway, with a trapped air pocket above it surrounding the tube opening."
+    },
+    {
+      "id": "index-patent-figure-4-front-cutaway-of-the-snorkel-139",
+      "text": "Patent Figure 4: front cutaway of the snorkel top. Dashed lines show the breathing tube running up inside the fin housing to a slanted opening near the top, with an arrow showing exhaled air directed down toward the slot.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Patent Figure 4: front cutaway of the snorkel top. Dashed lines show the breathing tube running up inside the fin housing to a slanted opening near the top, with an arrow showing exhaled air directed down toward the slot.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Patent Figure 4: front cutaway of the snorkel top. Dashed lines show the breathing tube running up inside the fin housing to a slanted opening near the top, with an arrow showing exhaled air directed down toward the slot."
+    },
+    {
+      "id": "index-photo-of-the-dorsal-aq-prototype-top-section-144",
+      "text": "Photo of the Dorsal AQ prototype top section: a black tube rising into a broad, swept-back fin-shaped housing. A narrow horizontal air slot runs along the fin's flat bottom edge, beside the tube.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Photo of the Dorsal AQ prototype top section: a black tube rising into a broad, swept-back fin-shaped housing. A narrow horizontal air slot runs along the fin's flat bottom edge, beside the tube.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Photo of the Dorsal AQ prototype top section: a black tube rising into a broad, swept-back fin-shaped housing. A narrow horizontal air slot runs along the fin's flat bottom edge, beside the tube."
+    },
+    {
+      "id": "index-close-up-photo-of-the-dorsal-aq-prototype-fin-172",
+      "text": "Close-up photo of the Dorsal AQ prototype fin: the narrow horizontal air slot (element 2) opens along the flat bottom edge of the fin, where it meets the tube. DORSAL AQ is molded in raised letters along the tube.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Close-up photo of the Dorsal AQ prototype fin: the narrow horizontal air slot (element 2) opens along the flat bottom edge of the fin, where it meets the tube. DORSAL AQ is molded in raised letters along the tube.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Close-up photo of the Dorsal AQ prototype fin: the narrow horizontal air slot (element 2) opens along the flat bottom edge of the fin, where it meets the tube. DORSAL AQ is molded in raised letters along the tube."
+    },
+    {
+      "id": "index-dorsal-aq-underwater-demonstration-video-177",
+      "text": "Dorsal AQ underwater demonstration video",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Dorsal AQ underwater demonstration video",
+      "attribute": "aria-label",
+      "quote": "\"",
+      "originalText": "Dorsal AQ underwater demonstration video"
+    },
+    {
+      "id": "index-prototype-top-section-outer-side-a-smooth-mat-241",
+      "text": "Prototype top section, outer side: a smooth matte-black fin with DORSAL AQ molded in raised letters down the tube and the horizontal air slot along the fin's bottom edge.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Prototype top section, outer side: a smooth matte-black fin with DORSAL AQ molded in raised letters down the tube and the horizontal air slot along the fin's bottom edge.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Prototype top section, outer side: a smooth matte-black fin with DORSAL AQ molded in raised letters down the tube and the horizontal air slot along the fin's bottom edge."
+    },
+    {
+      "id": "index-prototype-top-section-inner-head-side-face-sh-243",
+      "text": "Prototype top section, inner (head-side) face, showing the curved surface of the fin housing that sits against the side of the head.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Prototype top section, inner (head-side) face, showing the curved surface of the fin housing that sits against the side of the head.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Prototype top section, inner (head-side) face, showing the curved surface of the fin housing that sits against the side of the head."
+    },
+    {
+      "id": "index-prototype-top-section-viewed-at-an-angle-show-245",
+      "text": "Prototype top section viewed at an angle, showing how slim and swept-back the fin is from the side.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Prototype top section viewed at an angle, showing how slim and swept-back the fin is from the side.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Prototype top section viewed at an angle, showing how slim and swept-back the fin is from the side."
+    },
+    {
+      "id": "index-patent-figure-11-line-drawing-of-a-person-wea-247",
+      "text": "Patent Figure 11: line drawing of a person wearing the snorkel, with the mouthpiece in their mouth and the fin-shaped housing rising alongside the side of their head.",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Patent Figure 11: line drawing of a person wearing the snorkel, with the mouthpiece in their mouth and the fin-shaped housing rising alongside the side of their head.",
+      "attribute": "alt",
+      "quote": "\"",
+      "originalText": "Patent Figure 11: line drawing of a person wearing the snorkel, with the mouthpiece in their mouth and the fin-shaped housing rising alongside the side of their head."
+    },
+    {
+      "id": "index-dorsal-aq-back-to-top-292",
+      "text": "Dorsal AQ, back to top",
+      "classification": "sensitive",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Dorsal AQ, back to top",
+      "attribute": "aria-label",
+      "quote": "\"",
+      "originalText": "Dorsal AQ, back to top"
+    },
+    {
+      "id": "index-footer-295",
+      "text": "Footer",
+      "classification": "ordinary",
+      "file": "index.html",
+      "kind": "attribute",
+      "original": "Footer",
+      "attribute": "aria-label",
+      "quote": "\"",
+      "originalText": "Footer"
+    },
+    {
+      "id": "assistant-dorsal-aq-ai-technology-assistant-2",
+      "text": "Dorsal AQ | AI Technology Assistant",
+      "classification": "sensitive",
+      "file": "assistant.html",
+      "kind": "rawtext",
+      "original": "Dorsal AQ | AI Technology Assistant",
+      "originalText": "Dorsal AQ | AI Technology Assistant"
+    },
+    {
+      "id": "assistant-primary-3",
+      "text": "Primary",
+      "classification": "ordinary",
+      "file": "assistant.html",
+      "kind": "attribute",
+      "original": "Primary",
+      "attribute": "aria-label",
+      "quote": "\"",
+      "originalText": "Primary"
+    },
+    {
+      "id": "assistant-question-14",
+      "text": "Ask about Dorsal AQ...",
+      "classification": "ordinary",
+      "file": "assistant.html",
+      "kind": "attribute",
+      "original": "Ask about Dorsal AQ...",
+      "attribute": "placeholder",
+      "quote": "\"",
+      "originalText": "Ask about Dorsal AQ..."
+    },
+    {
+      "id": "ai-lab-dorsal-aq-controlled-ai-evaluation-1",
+      "text": "Dorsal AQ — Controlled AI Evaluation",
+      "classification": "sensitive",
+      "file": "ai-lab.html",
+      "kind": "rawtext",
+      "original": "Dorsal AQ — Controlled AI Evaluation",
+      "originalText": "Dorsal AQ — Controlled AI Evaluation"
     }
   ]
 }

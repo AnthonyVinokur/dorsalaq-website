@@ -1,2 +1,6 @@
 # Preserve reproducible knowledge artifact bytes.
 knowledge/approved-facts.json text eol=lf
+
+# Managed content must render identically on Windows and CI.
+*.html text eol=lf
+content/site.json text eol=lf

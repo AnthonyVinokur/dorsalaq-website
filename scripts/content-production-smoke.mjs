@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import { render, validate } from './content-gate.mjs';
+import { render, validate, forFile } from './content-gate.mjs';
 
 const base = new URL(
     process.argv[2] || 'https://dorsalaq.dev'
@@ -76,7 +76,7 @@ try {
 
     record(
         'managed_content',
-        render(home.body, manifest) === home.body,
+        render(home.body, forFile(manifest, "index.html")) === home.body,
         'Managed content differs from approved manifest'
     );
 
@@ -149,11 +149,12 @@ try {
 
         record(
             `${route}:page_identity`,
-            /<title>\s*Dorsal AQ \| AI Technology Assistant\s*<\/title>/i
+            /<title\b[^>]*>\s*Dorsal AQ \| AI Technology Assistant\s*<\/title>/i
                 .test(page.body),
             `${route}: incorrect page identity`
         );
 
+        record(`${route}:managed_content`, render(page.body, forFile(manifest,'assistant.html')) === page.body, 'Managed content differs');
         record(
             `${route}:csp`,
             /(?:^|;)\s*default-src\s+'none'\s*(?:;|$)/i
@@ -186,6 +187,8 @@ try {
         });
     }
 
+    const lab=await getPage('/ai-lab.html');
+    record('ai-lab:managed_content',render(lab.body,forFile(manifest,'ai-lab.html'))===lab.body,'Managed content differs');
     report.status = 'PASS';
 
 } catch (error) {
