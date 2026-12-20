@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "knowledge_version": "1.1.0",
+  "knowledge_version": "1.1.1",
   "application_id": "dorsalaq-website",
   "source_revision": "215cf22",
   "documents": [
@@ -28,7 +28,7 @@
     {
       "id": "dor-004",
       "title": "Mechanical design",
-      "content": "The Dorsal AQ design eliminates the mechanical float valve used by conventional dry snorkels.",
+      "content": "In a conventional dry snorkel that uses a float valve, the valve is intended to prevent water from entering the snorkel tube. Dorsal AQ is a valve-free dry snorkel design.",
       "source": "https://dorsalaq.dev/#top",
       "keywords": ["valve", "valves", "float", "mechanical", "moving", "parts"]
     },
