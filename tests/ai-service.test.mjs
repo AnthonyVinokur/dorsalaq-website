@@ -91,7 +91,7 @@ test("knowledge identity and retrieval evidence are recorded", async () => {
     { apiKey: "test-only", fetchImpl: mock.fetchImpl }
   );
 
-  assert.equal(result.knowledge_version, "1.1.0");
+  assert.equal(result.knowledge_version, "1.1.1");
   assert.match(result.knowledge_sha256, /^[a-f0-9]{64}$/);
   assert.deepEqual(result.retrieved_document_ids, ["dor-002"]);
   assert.equal(result.retrieved_sources[0].document_id, "dor-002");
@@ -189,4 +189,23 @@ test("provider request has bounded generation parameters", async () => {
   assert.equal(request.temperature, 0);
   assert.equal(request.max_tokens, 160);
   assert.ok(mock.calls[0].options.signal instanceof AbortSignal);
+});
+
+test("float valve question supplies the updated reference", async () => {
+  const mock = mockProvider("This is a simulated answer.");
+
+  const result = await answerQuestion(
+    "What does a float valve do in a conventional dry snorkel?",
+    { apiKey: "test-only", fetchImpl: mock.fetchImpl }
+  );
+
+  assert.ok(result.retrieved_document_ids.includes("dor-004"));
+
+  const request = JSON.parse(mock.calls[0].options.body);
+  const systemMessage = request.messages[0].content;
+
+  assert.match(
+    systemMessage,
+    /valve is intended to prevent water from entering the snorkel tube/i
+  );
 });

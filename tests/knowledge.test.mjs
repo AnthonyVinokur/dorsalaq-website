@@ -6,7 +6,7 @@ test("knowledge base loads successfully", () => {
   const knowledge = loadKnowledge();
 
   assert.equal(knowledge.schema_version, "1.0");
-  assert.equal(knowledge.knowledge_version, "1.1.0");
+  assert.equal(knowledge.knowledge_version, "1.1.1");
   assert.equal(knowledge.application_id, "dorsalaq-website");
   assert.equal(knowledge.documents.length, 7);
 });

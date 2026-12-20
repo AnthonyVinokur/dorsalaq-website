@@ -93,7 +93,7 @@ test("substring does not create false keyword match", () => {
 test("retrieval includes knowledge identity", () => {
   const result = retrieveDocuments("patent");
 
-  assert.equal(result.knowledge_version, "1.1.0");
+  assert.equal(result.knowledge_version, "1.1.1");
   assert.match(result.knowledge_sha256, /^[a-f0-9]{64}$/);
 });
 
@@ -109,5 +109,19 @@ test("inventor question retrieves inventor document", () => {
 
   assert.ok(
     result.retrieved_document_ids.includes("dor-007")
+  );
+});
+
+test("float valve question retrieves its intended function", () => {
+  const result = retrieveDocuments(
+    "What does a float valve do in a conventional dry snorkel?"
+  );
+
+  const document = result.documents.find(doc => doc.id === "dor-004");
+
+  assert.ok(document, "Expected to retrieve dor-004");
+  assert.match(
+    document.content,
+    /valve is intended to prevent water from entering the snorkel tube/i
   );
 });
