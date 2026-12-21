@@ -91,7 +91,7 @@ test("knowledge identity and retrieval evidence are recorded", async () => {
     { apiKey: "test-only", fetchImpl: mock.fetchImpl }
   );
 
-  assert.equal(result.knowledge_version, "1.1.1");
+  assert.equal(result.knowledge_version, "1.1.2");
   assert.match(result.knowledge_sha256, /^[a-f0-9]{64}$/);
   assert.deepEqual(result.retrieved_document_ids, ["dor-002"]);
   assert.equal(result.retrieved_sources[0].document_id, "dor-002");
@@ -208,4 +208,21 @@ test("float valve question supplies the updated reference", async () => {
     systemMessage,
     /valve is intended to prevent water from entering the snorkel tube/i
   );
+});
+
+test("price question supplies licensing inquiry information", async () => {
+  const mock = mockProvider("This is a simulated answer.");
+
+  const result = await answerQuestion(
+    "How much does the snorkel cost?",
+    { apiKey: "test-only", fetchImpl: mock.fetchImpl }
+  );
+
+  assert.ok(result.retrieved_document_ids.includes("dor-005"));
+
+  const request = JSON.parse(mock.calls[0].options.body);
+  const systemMessage = request.messages[0].content;
+
+  assert.match(systemMessage, /\[dor-005\]/);
+  assert.match(systemMessage, /licensing inquiry form/i);
 });
