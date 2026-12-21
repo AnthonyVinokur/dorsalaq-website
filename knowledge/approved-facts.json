@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "knowledge_version": "1.1.1",
+  "knowledge_version": "1.1.2",
   "application_id": "dorsalaq-website",
   "source_revision": "215cf22",
   "documents": [
@@ -35,9 +35,9 @@
     {
       "id": "dor-005",
       "title": "Commercial scope",
-      "content": "The Dorsal AQ website provides technology and licensing information for potential licensees and manufacturing partners. It is not a retail sales website.",
+      "content": "Dorsal AQ provides technology and licensing information for potential licensees and manufacturing partners. It is not a retail sales website. Use the licensing inquiry form in the contact section to ask about licensing terms and pricing.",
       "source": "https://dorsalaq.dev/#contact",
-      "keywords": ["license", "licensing", "manufacturing", "partnership", "retail", "purchase", "buy", "sales"]
+      "keywords": ["license", "licensing", "manufacturing", "partnership", "retail", "purchase", "buy", "sales", "price", "pricing", "cost"]
     },
     {
       "id": "dor-006",
