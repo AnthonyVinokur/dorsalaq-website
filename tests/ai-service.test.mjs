@@ -226,3 +226,29 @@ test("price question supplies licensing inquiry information", async () => {
   assert.match(systemMessage, /\[dor-005\]/);
   assert.match(systemMessage, /licensing inquiry form/i);
 });
+test("price question provides supported licensing guidance instructions", async () => {
+  const mock = mockProvider("This is a simulated answer.");
+
+  const result = await answerQuestion(
+    "How much does the snorkel cost?",
+    { apiKey: "test-only", fetchImpl: mock.fetchImpl }
+  );
+
+  assert.ok(result.retrieved_document_ids.includes("dor-005"));
+
+  const request = JSON.parse(mock.calls[0].options.body);
+  const systemMessage = request.messages[0].content;
+
+  assert.match(
+    systemMessage,
+    /If the visitor asks for a price, no price is provided/i
+  );
+  assert.match(
+    systemMessage,
+    /approved context explicitly identifies a licensing inquiry form/i
+  );
+  assert.match(
+    systemMessage,
+    /Do not invent a price or licensing terms/i
+  );
+});
