@@ -93,7 +93,7 @@ test("substring does not create false keyword match", () => {
 test("retrieval includes knowledge identity", () => {
   const result = retrieveDocuments("patent");
 
-  assert.equal(result.knowledge_version, "1.1.2");
+  assert.equal(result.knowledge_version, "1.1.3");
   assert.match(result.knowledge_sha256, /^[a-f0-9]{64}$/);
 });
 
@@ -135,4 +135,26 @@ test("price question retrieves licensing inquiry information", () => {
 
   assert.ok(document, "Expected to retrieve dor-005");
   assert.match(document.content, /licensing inquiry form/i);
+});
+
+test("patent slot question retrieves slot orientation", () => {
+  const result = retrieveDocuments(
+    "How is the housing slot oriented when the snorkel described in the patent is upright?"
+  );
+
+  const document = result.documents.find(doc => doc.id === "dor-008");
+
+  assert.ok(document, "Expected to retrieve dor-008");
+  assert.match(document.content, /horizontal.*parallel to the water surface/i);
+});
+
+test("patent breathing question retrieves submerged-slot fact", () => {
+  const result = retrieveDocuments(
+    "Does the DorsalAQ patent describe breathing through the snorkel while its housing is underwater?"
+  );
+
+  const document = result.documents.find(doc => doc.id === "dor-009");
+
+  assert.ok(document, "Expected to retrieve dor-009");
+  assert.match(document.content, /breathing through the snorkel stopping when the slot is submerged/i);
 });
