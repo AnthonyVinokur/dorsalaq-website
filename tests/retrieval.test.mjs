@@ -28,8 +28,8 @@ test("operating principle retrieves design document", () => {
   );
 
   assert.equal(result.retrieved_document_ids[0], "dor-003");
+  assert.match(result.documents[0].content, /dorsal-fin housing geometry/i);
 });
-
 test("unrelated question produces insufficient context", () => {
   const result = retrieveDocuments(
     "What is the capital of France?"
