@@ -28,8 +28,8 @@ test("operating principle retrieves design document", () => {
   );
 
   assert.equal(result.retrieved_document_ids[0], "dor-003");
+  assert.match(result.documents[0].content, /dorsal-fin housing geometry/i);
 });
-
 test("unrelated question produces insufficient context", () => {
   const result = retrieveDocuments(
     "What is the capital of France?"
@@ -93,7 +93,7 @@ test("substring does not create false keyword match", () => {
 test("retrieval includes knowledge identity", () => {
   const result = retrieveDocuments("patent");
 
-  assert.equal(result.knowledge_version, "1.1.3");
+  assert.equal(result.knowledge_version, "1.1.4");
   assert.match(result.knowledge_sha256, /^[a-f0-9]{64}$/);
 });
 
@@ -157,4 +157,15 @@ test("patent breathing question retrieves submerged-slot fact", () => {
 
   assert.ok(document, "Expected to retrieve dor-009");
   assert.match(document.content, /breathing through the snorkel stopping when the slot is submerged/i);
+});
+test("slot and air-pocket question retrieves the operating principle", () => {
+  const result = retrieveDocuments(
+    "According to the DorsalAQ patent, what role does the slot play in forming the air pocket that protects the breathing tube opening when the housing is submerged?"
+  );
+
+  const document = result.documents.find(doc => doc.id === "dor-003");
+
+  assert.ok(document, "Expected to retrieve dor-003");
+  assert.match(document.content, /water entering through the slot/i);
+  assert.match(document.content, /air pocket inside the housing/i);
 });
